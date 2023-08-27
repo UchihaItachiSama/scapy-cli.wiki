@@ -1,3 +1,16 @@
-Welcome to the scapy-cli wiki!
+# Welcome to the scapy-cli wiki
 
-You can find the documentation for scapy-cli here.
+This comprehensive Wiki includes installation instructions and a quick start guide for utilizing the tool to generate and send packets using its available modules.
+
+Detailed examples per module can be found under the [Examples](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples) section for reference.
+
+## Contents
+
+* [Home](https://github.com/UchihaItachiSama/scapy-cli/wiki)
+* [Installation](https://github.com/UchihaItachiSama/scapy-cli/wiki/Installation)
+* [Modules](https://github.com/UchihaItachiSama/scapy-cli/wiki/Modules)
+* [Examples](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples)
+
+## Issues & Enhancement
+
+For any bugs or new feature requests please feel free to open a new issue with the details [here](https://github.com/UchihaItachiSama/scapy-cli/issues).

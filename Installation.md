@@ -48,5 +48,4 @@ Enter your choice (1-7):
 
 - Select the desired module (1-7) and follow the prompts.
 
-For detailed documentation of each module refer to the Modules section.
-
+For detailed examples of each module refer to the [Examples](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples) section.
