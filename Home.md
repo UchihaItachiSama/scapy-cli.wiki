@@ -12,6 +12,7 @@ Detailed examples per module can be found under the [Examples](https://github.co
 * [Examples](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples)
   * [ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#icmp)
   * [ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#arp)
+  * [IGMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp)
 
 ## Issues & Enhancement
 

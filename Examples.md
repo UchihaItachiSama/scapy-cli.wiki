@@ -67,6 +67,7 @@ For detailed examples per module, please refer to the module specific documentat
 
 - [ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#icmp)
 - [ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#arp)
+- [IGMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp)
 
 ## ICMP
 
@@ -509,6 +510,271 @@ Address Resolution Protocol (reply)
     Sender IP address: 10.10.10.1
     Target MAC address: Universa_6c:0c:cc (00:1a:6b:6c:0c:cc)
     Target IP address: 10.10.10.2
+
+```
+
+</p>
+</details>
+
+## IGMP
+
+The IGMP module allows users to generate following IGMP packets:
+
+- v1
+  - Membership Query
+  - Membership Report
+- v2
+  - Membership Query, General
+  - Membership Query, Group-Specific
+  - Membership Report
+  - Leave Group
+- v3
+  - Membership Query, General
+  - Membership Query, Group-Specific
+  - Membership Query, Group-and-Source-Specific
+  - Membership Report
+  - Leave Group
+
+This module supports:
+
+- Multiple flows
+- Packet count & Outgoing interface per flow
+- Adding VLAN tags
+
+### IGMP v1
+
+> Membership Query
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 3
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+IGMP Version (v1/v2/v3) > v1
+
+IGMP Message Type:
+
+1 -- Membership Query
+2 -- Membership Report
+
+Enter your choice (1-2) > 1
+Sender MAC (de:ad:be:ef:ca:fe) > c4:ca:2b:b1:f6:39
+Sender IP > 192.168.14.10
+Tag (y/n) > n
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-27 10:39:04,770: INFO: IGMPv1 Membership Query Built
+###[ Ethernet ]###
+  dst       = 01:00:5e:00:00:01
+  src       = c4:ca:2b:b1:f6:39
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     =
+     frag      = 0
+     ttl       = 1
+     proto     = igmp
+     chksum    = None
+     src       = 192.168.14.10
+     dst       = 224.0.0.1
+     \options   \
+      |###[ IP Option Router Alert ]###
+      |  copy_flag = 1
+      |  optclass  = control
+      |  option    = router_alert
+      |  length    = 4
+      |  alert     = router_shall_examine_packet
+###[ IGMP ]###
+        type      = Group Membership Query
+        mrcode    = 0
+        chksum    = None
+        gaddr     = 0.0.0.0
+
+2023-08-27 10:39:04,772: INFO: Sending out all flows
+2023-08-27 10:39:04,814: INFO: Done sending all flows
+2023-08-27 10:39:04,848: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39), Dst: IPv4mcast_01 (01:00:5e:00:00:01)
+    Destination: IPv4mcast_01 (01:00:5e:00:00:01)
+    Source: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.168.14.10, Dst: 224.0.0.1
+    0100 .... = Version: 4
+    .... 0110 = Header Length: 24 bytes (6)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: IGMP (2)
+    Header Checksum: 0x7623 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.168.14.10
+    Destination Address: 224.0.0.1
+    Options: (4 bytes), Router Alert
+Internet Group Management Protocol
+    [IGMP Version: 1]
+    Type: Membership Query (0x11)
+    Reserved: 00
+    Checksum: 0xeeff [correct]
+    [Checksum Status: Good]
+    Multicast Address: 0.0.0.0
+
+```
+
+</p>
+</details>
+
+> Membership Report
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 3
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+IGMP Version (v1/v2/v3) > v1
+
+IGMP Message Type:
+
+1 -- Membership Query
+2 -- Membership Report
+
+Enter your choice (1-2) > 2
+Sender MAC (de:ad:be:ef:ca:fe) > fa:16:3e:35:d1:43
+Sender IP > 192.168.14.20
+Multicast Address > 239.1.1.1
+Tag (y/n) > y
+VLAN Tag (x,y) > 10
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-27 10:43:11,658: INFO: IGMPv1 Membership Report
+###[ Ethernet ]###
+  dst       = 01:00:5e:01:01:01
+  src       = fa:16:3e:35:d1:43
+  type      = n_802_1Q
+###[ 802.1Q ]###
+     prio      = 0
+     id        = 0
+     vlan      = 10
+     type      = IPv4
+###[ IP ]###
+        version   = 4
+        ihl       = None
+        tos       = 0x0
+        len       = None
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 1
+        proto     = igmp
+        chksum    = None
+        src       = 192.168.14.20
+        dst       = 239.1.1.1
+        \options   \
+         |###[ IP Option Router Alert ]###
+         |  copy_flag = 1
+         |  optclass  = control
+         |  option    = router_alert
+         |  length    = 4
+         |  alert     = router_shall_examine_packet
+###[ IGMP ]###
+           type      = Version 1 - Membership Report
+           mrcode    = 0
+           chksum    = None
+           gaddr     = 239.1.1.1
+
+2023-08-27 10:43:11,659: INFO: Sending out all flows
+2023-08-27 10:43:11,698: INFO: Done sending all flows
+2023-08-27 10:43:11,733: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: fa:16:3e:35:d1:43 (fa:16:3e:35:d1:43), Dst: IPv4mcast_01:01:01 (01:00:5e:01:01:01)
+    Destination: IPv4mcast_01:01:01 (01:00:5e:01:01:01)
+    Source: fa:16:3e:35:d1:43 (fa:16:3e:35:d1:43)
+    Type: 802.1Q Virtual LAN (0x8100)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 10
+    000. .... .... .... = Priority: Best Effort (default) (0)
+    ...0 .... .... .... = DEI: Ineligible
+    .... 0000 0000 1010 = ID: 10
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.168.14.20, Dst: 239.1.1.1
+    0100 .... = Version: 4
+    .... 0110 = Header Length: 24 bytes (6)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: IGMP (2)
+    Header Checksum: 0x6618 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.168.14.20
+    Destination Address: 239.1.1.1
+    Options: (4 bytes), Router Alert
+Internet Group Management Protocol
+    [IGMP Version: 1]
+    Type: Membership Report (0x12)
+    Reserved: 00
+    Checksum: 0xfdfc [correct]
+    [Checksum Status: Good]
+    Multicast Address: 239.1.1.1
 
 ```
 
