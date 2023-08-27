@@ -63,6 +63,11 @@ Generate random Vxlan ICMP Packet? (y/n) >
 
 For detailed examples per module, please refer to the module specific documentation.
 
+## Module Examples
+
+- [ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#icmp)
+- [ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#arp)
+
 ## ICMP
 
 The ICMP module allows users to generate following ICMP packets:
@@ -313,6 +318,197 @@ Internet Control Message Protocol
     Sequence Number (BE): 0 (0x0000)
     Sequence Number (LE): 0 (0x0000)
     Data (64 bytes)
+
+```
+
+</p>
+</details>
+
+## ARP
+
+The ARP module allows users to generate following ARP packets:
+
+- ARP Request
+- ARP Reply
+
+This module supports:
+
+- Multiple flows
+- Packet count & Outgoing interface per flow
+- Random automated packet generation
+- Full manual packet generation
+- Adding VLAN tags
+
+### ARP Request
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 2
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Generate random ARP Packet? (y/n) > y
+ARP Type (req/resp) > req
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-27 10:22:42,431: INFO: ARP packet built
+###[ Ethernet ]###
+  dst       = ff:ff:ff:ff:ff:ff
+  src       = c4:ca:2b:b1:f6:39
+  type      = ARP
+###[ ARP ]###
+     hwtype    = Ethernet (10Mb)
+     ptype     = IPv4
+     hwlen     = None
+     plen      = None
+     op        = who-has
+     hwsrc     = c4:ca:2b:b1:f6:39
+     psrc      = 172.30.244.205
+     hwdst     = 00:00:00:00:00:00
+     pdst      = 172.16.68.167
+
+2023-08-27 10:22:42,432: INFO: Sending out all flows
+2023-08-27 10:22:42,474: INFO: Done sending all flows
+2023-08-27 10:22:42,509: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+    Destination: Broadcast (ff:ff:ff:ff:ff:ff)
+    Source: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39)
+    Type: ARP (0x0806)
+Address Resolution Protocol (request)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: request (1)
+    Sender MAC address: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39)
+    Sender IP address: 172.30.244.205
+    Target MAC address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Target IP address: 172.16.68.167
+
+```
+
+</p>
+</details>
+
+### ARP Response
+
+> Manual packet generation with VLAN Tag
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 2
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Generate random ARP Packet? (y/n) > n
+ARP Type (req/resp) > resp
+Source MAC (de:ad:be:ef:ca:fe) > 00:1d:09:f0:92:ab
+Destination MAC > 00:1a:6b:6c:0c:cc
+Sender MAC > 00:1d:09:f0:92:ab
+Sender IP > 10.10.10.1
+Target MAC > 00:1a:6b:6c:0c:cc
+Target IP > 10.10.10.2
+Tag (y/n) > y
+VLAN Tag (x,y) > 20
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-27 10:27:29,750: INFO: ARP packet built
+###[ Ethernet ]###
+  dst       = 00:1a:6b:6c:0c:cc
+  src       = 00:1d:09:f0:92:ab
+  type      = n_802_1Q
+###[ 802.1Q ]###
+     prio      = 0
+     id        = 0
+     vlan      = 20
+     type      = ARP
+###[ ARP ]###
+        hwtype    = Ethernet (10Mb)
+        ptype     = IPv4
+        hwlen     = None
+        plen      = None
+        op        = is-at
+        hwsrc     = 00:1d:09:f0:92:ab
+        psrc      = 10.10.10.1
+        hwdst     = 00:1a:6b:6c:0c:cc
+        pdst      = 10.10.10.2
+
+2023-08-27 10:27:29,751: INFO: Sending out all flows
+2023-08-27 10:27:29,802: INFO: Done sending all flows
+2023-08-27 10:27:29,835: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: Dell_f0:92:ab (00:1d:09:f0:92:ab), Dst: Universa_6c:0c:cc (00:1a:6b:6c:0c:cc)
+    Destination: Universa_6c:0c:cc (00:1a:6b:6c:0c:cc)
+    Source: Dell_f0:92:ab (00:1d:09:f0:92:ab)
+    Type: 802.1Q Virtual LAN (0x8100)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 20
+    000. .... .... .... = Priority: Best Effort (default) (0)
+    ...0 .... .... .... = DEI: Ineligible
+    .... 0000 0001 0100 = ID: 20
+    Type: ARP (0x0806)
+Address Resolution Protocol (reply)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: reply (2)
+    Sender MAC address: Dell_f0:92:ab (00:1d:09:f0:92:ab)
+    Sender IP address: 10.10.10.1
+    Target MAC address: Universa_6c:0c:cc (00:1a:6b:6c:0c:cc)
+    Target IP address: 10.10.10.2
 
 ```
 
