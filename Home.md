@@ -20,6 +20,7 @@ Detailed examples per module can be found under the [Examples](https://github.co
   * [VXLAN](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan)
     * [VXLAN Inner ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-icmp)
     * [VXLAN Inner UDP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-udp)
+    * [VXLAN Inner TCP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-tcp)
 
 ## Issues & Enhancement
 
