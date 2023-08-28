@@ -77,6 +77,7 @@ For detailed examples per module, please refer to the module specific documentat
   - [VXLAN Inner UDP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-udp)
   - [VXLAN Inner TCP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-tcp)
   - [VXLAN Inner ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-arp)
+- [Load PCAP File](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#load-pcap-file)
 
 ## ICMP
 
@@ -3263,6 +3264,121 @@ Address Resolution Protocol (reply)
     Target MAC address: fa:16:3e:38:94:9d (fa:16:3e:38:94:9d)
     Target IP address: 192.168.12.3
 
+```
+
+</p>
+</details>
+
+## Load PCAP File
+
+This module allows users to load packets from a packet cpature file on disk and then edit and replay the packets from an interface.
+*Provide the abosolute path to the capture file being loaded.*
+
+> Edit and replay - Specific IP Flows
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 6
+Path to pcap file > /mnt/flash/test-trace.pcap
+2023-08-28 13:37:01,057: INFO: Pcap file loaded successfully!
+
+Select action:
+
+1 -- Edit and replay all packets
+2 -- Edit and replay specific IP flows
+3 -- Edit and replay specific non-IP flows
+4 -- Replay the same pcap
+
+Enter your choice (1-4) > 2
+2023-08-28 13:37:10,170: INFO: Following unique flows found in capture...
+|  Index  | Source       | Destination   |  Packet Count  |
+|---------|--------------|---------------|----------------|
+|    1    | 172.168.5.71 | 172.168.5.48  |       34       |
+|    2    | 172.168.5.48 | 172.168.5.71  |       34       |
+
+Select flows to modify and replay (all to modify all IP flows) > 1
+
+Modify flow [  ('172.168.5.71', '172.168.5.48')  ]
+
+Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
+Destination MAC > de:ad:be:ef:ca:fe
+Source IP > 192.168.14.1
+Destination IP > 192.168.14.2
+Count (c for continous) > 1
+Source Interface > et48
+2023-08-28 13:37:57,153: INFO: Packets after change...
+0000 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0001 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0002 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0003 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0004 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0005 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0006 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0007 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0008 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0009 Ether / IP / ICMP 192.168.14.1 > 192.168.14.2 echo-request 0 / Raw
+0010 Ether / IP / TCP 192.168.14.1:http > 192.168.14.2:49946 SA
+0011 Ether / IP / TCP 192.168.14.1:http > 192.168.14.2:49946 FA
+0012 Ether / IP / TCP 192.168.14.1:https > 192.168.14.2:45152 SA
+0013 Ether / IP / TCP 192.168.14.1:https > 192.168.14.2:45152 FA
+0014 Ether / IP / TCP 192.168.14.1:55072 > 192.168.14.2:http PA / Raw
+0015 Ether / IP / TCP 192.168.14.1:55072 > 192.168.14.2:http A
+0016 Ether / IP / TCP 192.168.14.1:55072 > 192.168.14.2:http A
+0017 Ether / IP / TCP 192.168.14.1:55072 > 192.168.14.2:http A
+0018 Ether / IP / TCP 192.168.14.1:55072 > 192.168.14.2:http FA
+0019 Ether / IP / TCP 192.168.14.1:55072 > 192.168.14.2:http A
+0020 Ether / IP / TCP 192.168.14.1:39668 > 192.168.14.2:https S
+0021 Ether / IP / TCP 192.168.14.1:39668 > 192.168.14.2:https A
+0022 Ether / IP / TCP 192.168.14.1:39668 > 192.168.14.2:https PA / Raw
+0023 Ether / IP / TCP 192.168.14.1:39668 > 192.168.14.2:https A
+0024 Ether / IP / TCP 192.168.14.1:39668 > 192.168.14.2:https PA / Raw
+0025 Ether / IP / TCP 192.168.14.1:39668 > 192.168.14.2:https A
+0026 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https S
+0027 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https A
+0028 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https PA / Raw
+0029 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https A
+0030 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https PA / Raw
+0031 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https PA / Raw
+0032 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https A
+0033 Ether / IP / TCP 192.168.14.1:39670 > 192.168.14.2:https A
+2023-08-28 13:37:57,159: INFO: Sending out modified flows...
+2023-08-28 13:37:57,230: INFO: Done sending all flows
+2023-08-28 13:37:57,231: INFO: Done with PCAP module
+2023-08-28 13:37:57,265: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: de:ad:be:ef:ca:fe (de:ad:be:ef:ca:fe)
+Internet Protocol Version 4, Src: 192.168.14.1, Dst: 192.168.14.2
+Internet Control Message Protocol
+
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: de:ad:be:ef:ca:fe (de:ad:be:ef:ca:fe)
+Internet Protocol Version 4, Src: 192.168.14.1, Dst: 192.168.14.2
+Transmission Control Protocol, Src Port: 80, Dst Port: 49946, Seq: 0, Ack: 1, Len: 0
+
+<--snipped-->
 ```
 
 </p>
