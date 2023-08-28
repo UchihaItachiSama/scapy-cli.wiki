@@ -1935,3 +1935,208 @@ Internet Group Management Protocol
 
 </p>
 </details>
+
+## Multicast
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 4
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random Multicast Packet? (y/n) > y
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 12:31:45,829: INFO: Multicast Packet built
+###[ Ethernet ]###
+  dst       = 01:00:5e:2c:58:6b
+  src       = c4:ca:2b:b1:f6:39
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     =
+     frag      = 0
+     ttl       = 251
+     proto     = udp
+     chksum    = None
+     src       = 172.17.46.60
+     dst       = 239.172.88.107
+     \options   \
+###[ UDP ]###
+        sport     = 54840
+        dport     = 54840
+        len       = None
+        chksum    = None
+###[ Raw ]###
+           load      = '\t\\xdd*\\xa1\\xe3\\x86:ų\\xa5\\x9b~P}\\xbc\\xaa~g\x17H\\x81\\xf0\x06\\xe3\\xef4\x0e\\x91\\wt\\x92\\xdcBa+\x1f\\xf0&h\\xf3\\xb1U\\xf2\\xcee\\xc1\\xf2\\xba_\\xe6\\x8e#>\\x90\\xaee\\x9dn\\xed%\\x9f\\xaf\\x9f'
+
+2023-08-28 12:31:45,830: INFO: Sending out all flows
+2023-08-28 12:31:45,902: INFO: Done sending all flows
+2023-08-28 12:31:45,935: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39), Dst: IPv4mcast_2c:58:6b (01:00:5e:2c:58:6b)
+    Destination: IPv4mcast_2c:58:6b (01:00:5e:2c:58:6b)
+    Source: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 172.17.46.60, Dst: 239.172.88.107
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 92
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 251
+    Protocol: UDP (17)
+    Header Checksum: 0x9d2a [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 172.17.46.60
+    Destination Address: 239.172.88.107
+User Datagram Protocol, Src Port: 54840, Dst Port: 54840
+Data (64 bytes)
+
+```
+
+</p>
+</details>
+
+> Manual packet generation with VLAN Tag
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 4
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random Multicast Packet? (y/n) > n
+Source MAC (de:ad:be:ef:ca:fe) > c4:ca:2b:b1:f6:39
+Source IP > 192.168.1.6
+Destination IP > 239.1.1.1
+UDP Source Port > 65535
+UDP Destination Port > 54840
+Tag (y/n) > y
+VLAN Tag (x,y) > 10
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 12:33:14,323: INFO: UDP Packet built
+###[ Ethernet ]###
+  dst       = 01:00:5e:01:01:01
+  src       = c4:ca:2b:b1:f6:39
+  type      = n_802_1Q
+###[ 802.1Q ]###
+     prio      = 0
+     id        = 0
+     vlan      = 10
+     type      = IPv4
+###[ IP ]###
+        version   = 4
+        ihl       = None
+        tos       = 0x0
+        len       = None
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 28
+        proto     = udp
+        chksum    = None
+        src       = 192.168.1.6
+        dst       = 239.1.1.1
+        \options   \
+###[ UDP ]###
+           sport     = 65535
+           dport     = 54840
+           len       = None
+           chksum    = None
+###[ Raw ]###
+              load      = '\\xdes\\xc3i\x0b\\x92\\xc3\x02\\x9b\\x8f\t$\\x9f\x1a-\n\\xe1Y\\xea\x16\\xbe\\xedL5\\xf0\\x96\t\\xb9\\x8da\\xfcF.\t.Y[\\xb9b\\x8a\\x9a\\xbc=\\xbe<\x0bڸ\\xaf\x19\\x90\x15\\xf0\\xb4BT\\xa8\nA\\xed\\x91\\xe5_<'
+
+2023-08-28 12:33:14,324: INFO: Sending out all flows
+2023-08-28 12:33:14,374: INFO: Done sending all flows
+2023-08-28 12:33:14,407: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39), Dst: IPv4mcast_01:01:01 (01:00:5e:01:01:01)
+    Destination: IPv4mcast_01:01:01 (01:00:5e:01:01:01)
+    Source: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39)
+    Type: 802.1Q Virtual LAN (0x8100)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 10
+    000. .... .... .... = Priority: Best Effort (default) (0)
+    ...0 .... .... .... = DEI: Ineligible
+    .... 0000 0000 1010 = ID: 10
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.168.1.6, Dst: 239.1.1.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 92
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 28
+    Protocol: UDP (17)
+    Header Checksum: 0xecdf [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.168.1.6
+    Destination Address: 239.1.1.1
+User Datagram Protocol, Src Port: 65535, Dst Port: 54840
+Data (64 bytes)
+
+```
+
+</p>
+</details>

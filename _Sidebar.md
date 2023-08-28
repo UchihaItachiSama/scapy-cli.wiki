@@ -8,3 +8,4 @@
     * [IGMPv1](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v1)
     * [IGMPv2](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v2)
     * [IGMPv3](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v3)
+  * [Multicast](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#multicast)
