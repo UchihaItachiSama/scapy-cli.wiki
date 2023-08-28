@@ -76,6 +76,7 @@ For detailed examples per module, please refer to the module specific documentat
   - [VXLAN Inner ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-icmp)
   - [VXLAN Inner UDP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-udp)
   - [VXLAN Inner TCP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-tcp)
+  - [VXLAN Inner ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-arp)
 
 ## ICMP
 
@@ -3010,6 +3011,258 @@ Virtual eXtensible Local Area Network
 Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: de:ad:be:ef:ca:fe (de:ad:be:ef:ca:fe)
 Internet Protocol Version 4, Src: 192.168.11.1, Dst: 192.168.11.2
 Transmission Control Protocol, Src Port: 54838, Dst Port: 80, Seq: 0, Len: 0
+```
+
+</p>
+</details>
+
+### VXLAN Inner ARP
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 5
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- Vxlan - Inner ICMP
+2 -- Vxlan - Inner UDP
+3 -- Vxlan - Inner TCP
+4 -- Vxlan - Inner ARP
+
+Enter your choice (1-3) > 4
+Generate random Vxlan ARP Packet? (y/n) > y
+ARP Type (req/resp) > req
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 13:23:17,719: INFO: Inner ARP packet built
+2023-08-28 13:23:17,720: INFO: VXLAN ARP packet built
+###[ Ethernet ]###
+  dst       = 68:ef:7c:2d:0c:be
+  src       = c4:ca:2b:b1:f6:39
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     = DF
+     frag      = 0
+     ttl       = 186
+     proto     = udp
+     chksum    = None
+     src       = 192.174.57.89
+     dst       = 192.172.16.51
+     \options   \
+###[ UDP ]###
+        sport     = 51906
+        dport     = 4789
+        len       = None
+        chksum    = None
+###[ VXLAN ]###
+           flags     = Instance
+           reserved1 = 0
+           vni       = 0xd6709
+           reserved2 = 0x0
+###[ Ethernet ]###
+              dst       = ff:ff:ff:ff:ff:ff
+              src       = dd:e6:65:66:df:0c
+              type      = ARP
+###[ ARP ]###
+                 hwtype    = Ethernet (10Mb)
+                 ptype     = IPv4
+                 hwlen     = None
+                 plen      = None
+                 op        = who-has
+                 hwsrc     = dd:e6:65:66:df:0c
+                 psrc      = 172.20.96.38
+                 hwdst     = 00:00:00:00:00:00
+                 pdst      = 172.20.209.178
+
+2023-08-28 13:23:17,721: INFO: Sending out all flows
+2023-08-28 13:23:17,806: INFO: Done sending all flows
+2023-08-28 13:23:17,839: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39), Dst: 68:ef:7c:2d:0c:be (68:ef:7c:2d:0c:be)
+Internet Protocol Version 4, Src: 192.174.57.89, Dst: 192.172.16.51
+User Datagram Protocol, Src Port: 51906, Dst Port: 4789
+Virtual eXtensible Local Area Network
+    Flags: 0x0800, VXLAN Network ID (VNI)
+    Group Policy ID: 0
+    VXLAN Network Identifier (VNI): 878345
+    Reserved: 0
+Ethernet II, Src: dd:e6:65:66:df:0c (dd:e6:65:66:df:0c), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: request (1)
+    Sender MAC address: dd:e6:65:66:df:0c (dd:e6:65:66:df:0c)
+    Sender IP address: 172.20.96.38
+    Target MAC address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Target IP address: 172.20.209.178
+```
+
+</p>
+</details>
+
+> Manual packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 5
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- Vxlan - Inner ICMP
+2 -- Vxlan - Inner UDP
+3 -- Vxlan - Inner TCP
+4 -- Vxlan - Inner ARP
+
+Enter your choice (1-3) > 4
+Generate random Vxlan ARP Packet? (y/n) > n
+ARP Type (req/resp) > resp
+Inner Source MAC (de:ad:be:ef:ca:fe) > fa:16:3e:8c:59:a3
+Inner Destination MAC > fa:16:3e:38:94:9d
+Inner Sender MAC > fa:16:3e:8c:59:a3
+Inner Sender IP > 192.168.12.2
+Inner Target MAC > fa:16:3e:38:94:9d
+Inner Target IP > 192.168.12.3
+Outer Source MAC (de:ad:be:af:ca:fe) > ba:ad:be:ef:ca:fe
+Outer Destination MAC > de:ad:be:ef:ca:fe
+Outer Source IP > 1.1.1.1
+Outer Destination IP > 2.2.2.2
+Outer UDP Source Port > 51906
+Outer UDP Destination Port (default 4789) >
+VNI > 1010
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 13:27:35,150: INFO: Inner ARP packet built
+2023-08-28 13:27:35,150: INFO: Vxlan ARP Packet built
+###[ Ethernet ]###
+  dst       = de:ad:be:ef:ca:fe
+  src       = ba:ad:be:ef:ca:fe
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     = DF
+     frag      = 0
+     ttl       = 55
+     proto     = udp
+     chksum    = None
+     src       = 1.1.1.1
+     dst       = 2.2.2.2
+     \options   \
+###[ UDP ]###
+        sport     = 51906
+        dport     = 4789
+        len       = None
+        chksum    = None
+###[ VXLAN ]###
+           flags     = Instance
+           reserved1 = 0
+           vni       = 0x3f2
+           reserved2 = 0x0
+###[ Ethernet ]###
+              dst       = fa:16:3e:38:94:9d
+              src       = fa:16:3e:8c:59:a3
+              type      = ARP
+###[ ARP ]###
+                 hwtype    = Ethernet (10Mb)
+                 ptype     = IPv4
+                 hwlen     = None
+                 plen      = None
+                 op        = is-at
+                 hwsrc     = fa:16:3e:8c:59:a3
+                 psrc      = 192.168.12.2
+                 hwdst     = fa:16:3e:38:94:9d
+                 pdst      = 192.168.12.3
+
+2023-08-28 13:27:35,151: INFO: Sending out all flows
+2023-08-28 13:27:35,202: INFO: Done sending all flows
+2023-08-28 13:27:35,234: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: de:ad:be:ef:ca:fe (de:ad:be:ef:ca:fe)
+Internet Protocol Version 4, Src: 1.1.1.1, Dst: 2.2.2.2
+User Datagram Protocol, Src Port: 51906, Dst Port: 4789
+Virtual eXtensible Local Area Network
+    Flags: 0x0800, VXLAN Network ID (VNI)
+    Group Policy ID: 0
+    VXLAN Network Identifier (VNI): 1010
+    Reserved: 0
+Ethernet II, Src: fa:16:3e:8c:59:a3 (fa:16:3e:8c:59:a3), Dst: fa:16:3e:38:94:9d (fa:16:3e:38:94:9d)
+Address Resolution Protocol (reply)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: reply (2)
+    Sender MAC address: fa:16:3e:8c:59:a3 (fa:16:3e:8c:59:a3)
+    Sender IP address: 192.168.12.2
+    Target MAC address: fa:16:3e:38:94:9d (fa:16:3e:38:94:9d)
+    Target IP address: 192.168.12.3
+
 ```
 
 </p>
