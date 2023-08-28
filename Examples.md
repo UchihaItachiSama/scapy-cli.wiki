@@ -780,3 +780,487 @@ Internet Group Management Protocol
 
 </p>
 </details>
+
+### IGMP v2
+
+> Membership Query, General
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 3
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+IGMP Version (v1/v2/v3) > v2
+
+IGMP Message Type:
+
+1 -- Membership Query, General
+2 -- Membership Query, Group-Specific
+3 -- Membership Report
+4 -- Leave Group
+
+Enter your choice (1-4) > 1
+Sender MAC (de:ad:be:ef:ca:fe) > 00:1b:11:10:26:11
+Sender IP > 192.168.1.2
+Tag (y/n) > n
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 11:48:45,172: INFO: IGMPv2 Membership Query Built
+###[ Ethernet ]###
+  dst       = 01:00:5e:00:00:01
+  src       = 00:1b:11:10:26:11
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     =
+     frag      = 0
+     ttl       = 1
+     proto     = igmp
+     chksum    = None
+     src       = 192.168.1.2
+     dst       = 224.0.0.1
+     \options   \
+      |###[ IP Option Router Alert ]###
+      |  copy_flag = 1
+      |  optclass  = control
+      |  option    = router_alert
+      |  length    = 4
+      |  alert     = router_shall_examine_packet
+###[ IGMP ]###
+        type      = Group Membership Query
+        mrcode    = 20
+        chksum    = None
+        gaddr     = 0.0.0.0
+
+2023-08-28 11:48:45,173: INFO: Sending out all flows
+2023-08-28 11:48:45,214: INFO: Done sending all flows
+2023-08-28 11:48:45,249: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: D-Link_10:26:11 (00:1b:11:10:26:11), Dst: IPv4mcast_01 (01:00:5e:00:00:01)
+    Destination: IPv4mcast_01 (01:00:5e:00:00:01)
+    Source: D-Link_10:26:11 (00:1b:11:10:26:11)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.168.1.2, Dst: 224.0.0.1
+    0100 .... = Version: 4
+    .... 0110 = Header Length: 24 bytes (6)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: IGMP (2)
+    Header Checksum: 0x832b [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.168.1.2
+    Destination Address: 224.0.0.1
+    Options: (4 bytes), Router Alert
+Internet Group Management Protocol
+    [IGMP Version: 2]
+    Type: Membership Query (0x11)
+    Max Resp Time: 2.0 sec (0x14)
+    Checksum: 0xeeeb [correct]
+    [Checksum Status: Good]
+    Multicast Address: 0.0.0.0
+
+```
+
+</p>
+</details>
+
+> Membership Query, Group-Specific
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 3
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+IGMP Version (v1/v2/v3) > v2
+
+IGMP Message Type:
+
+1 -- Membership Query, General
+2 -- Membership Query, Group-Specific
+3 -- Membership Report
+4 -- Leave Group
+
+Enter your choice (1-4) > 2
+Sender MAC (de:ad:be:ef:ca:fe) > 00:1b:11:10:26:11
+Sender IP > 192.168.1.3
+Multicast Address > 239.255.255.240
+Tag (y/n) > y
+VLAN Tag (x,y) > 10
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 11:51:27,134: INFO: IGMPv2 Membership Query, Group specific
+###[ Ethernet ]###
+  dst       = 01:00:5e:7f:ff:f0
+  src       = 00:1b:11:10:26:11
+  type      = n_802_1Q
+###[ 802.1Q ]###
+     prio      = 0
+     id        = 0
+     vlan      = 10
+     type      = IPv4
+###[ IP ]###
+        version   = 4
+        ihl       = None
+        tos       = 0x0
+        len       = None
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 1
+        proto     = igmp
+        chksum    = None
+        src       = 192.168.1.3
+        dst       = 239.255.255.240
+        \options   \
+         |###[ IP Option Router Alert ]###
+         |  copy_flag = 1
+         |  optclass  = control
+         |  option    = router_alert
+         |  length    = 4
+         |  alert     = router_shall_examine_packet
+###[ IGMP ]###
+           type      = Group Membership Query
+           mrcode    = 20
+           chksum    = None
+           gaddr     = 239.255.255.240
+
+2023-08-28 11:51:27,135: INFO: Sending out all flows
+2023-08-28 11:51:27,182: INFO: Done sending all flows
+2023-08-28 11:51:27,219: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Frame 24: 50 bytes on wire (400 bits), 50 bytes captured (400 bits) on interface -, id 0
+Ethernet II, Src: D-Link_10:26:11 (00:1b:11:10:26:11), Dst: IPv4mcast_7f:ff:f0 (01:00:5e:7f:ff:f0)
+    Destination: IPv4mcast_7f:ff:f0 (01:00:5e:7f:ff:f0)
+    Source: D-Link_10:26:11 (00:1b:11:10:26:11)
+    Type: 802.1Q Virtual LAN (0x8100)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 10
+Internet Protocol Version 4, Src: 192.168.1.3, Dst: 239.255.255.240
+    0100 .... = Version: 4
+    .... 0110 = Header Length: 24 bytes (6)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: IGMP (2)
+    Header Checksum: 0x733b [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.168.1.3
+    Destination Address: 239.255.255.240
+    Options: (4 bytes), Router Alert
+Internet Group Management Protocol
+    [IGMP Version: 2]
+    Type: Membership Query (0x11)
+    Max Resp Time: 2.0 sec (0x14)
+    Checksum: 0xfefa [correct]
+    [Checksum Status: Good]
+    Multicast Address: 239.255.255.240
+
+```
+
+</p>
+</details>
+
+> Membership Report
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 3
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+IGMP Version (v1/v2/v3) > v2
+
+IGMP Message Type:
+
+1 -- Membership Query, General
+2 -- Membership Query, Group-Specific
+3 -- Membership Report
+4 -- Leave Group
+
+Enter your choice (1-4) > 3
+Sender MAC (de:ad:be:ef:ca:fe) > 00:1b:11:10:26:11
+Sender IP > 192.168.1.3
+Multicast Address > 225.1.1.4
+Tag (y/n) > n
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 11:55:05,699: INFO: IGMPv2 Membership Report
+###[ Ethernet ]###
+  dst       = 01:00:5e:01:01:04
+  src       = 00:1b:11:10:26:11
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     =
+     frag      = 0
+     ttl       = 1
+     proto     = igmp
+     chksum    = None
+     src       = 192.168.1.3
+     dst       = 225.1.1.4
+     \options   \
+      |###[ IP Option Router Alert ]###
+      |  copy_flag = 1
+      |  optclass  = control
+      |  option    = router_alert
+      |  length    = 4
+      |  alert     = router_shall_examine_packet
+###[ IGMP ]###
+        type      = Version 2 - Membership Report
+        mrcode    = 0
+        chksum    = None
+        gaddr     = 225.1.1.4
+
+2023-08-28 11:55:05,699: INFO: Sending out all flows
+2023-08-28 11:55:05,738: INFO: Done sending all flows
+2023-08-28 11:55:05,770: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: D-Link_10:26:11 (00:1b:11:10:26:11), Dst: IPv4mcast_01:01:04 (01:00:5e:01:01:04)
+    Destination: IPv4mcast_01:01:04 (01:00:5e:01:01:04)
+    Source: D-Link_10:26:11 (00:1b:11:10:26:11)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.168.1.3, Dst: 225.1.1.4
+    0100 .... = Version: 4
+    .... 0110 = Header Length: 24 bytes (6)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: IGMP (2)
+    Header Checksum: 0x8126 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.168.1.3
+    Destination Address: 225.1.1.4
+    Options: (4 bytes), Router Alert
+Internet Group Management Protocol
+    [IGMP Version: 2]
+    Type: Membership Report (0x16)
+    Max Resp Time: 0.0 sec (0x00)
+    Checksum: 0x07fa [correct]
+    [Checksum Status: Good]
+    Multicast Address: 225.1.1.4
+
+```
+
+</p>
+</details>
+
+> Leave Group
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 3
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+IGMP Version (v1/v2/v3) > v2
+
+IGMP Message Type:
+
+1 -- Membership Query, General
+2 -- Membership Query, Group-Specific
+3 -- Membership Report
+4 -- Leave Group
+
+Enter your choice (1-4) > 4
+Sender MAC (de:ad:be:ef:ca:fe) > 00:1b:11:10:26:11
+Sender IP > 192.168.1.5
+Multicast Address > 225.1.1.4
+Tag (y/n) > y
+VLAN Tag > 20
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 11:57:04,380: INFO: IGMPv2 Leave Message
+###[ Ethernet ]###
+  dst       = 01:00:5e:00:00:02
+  src       = 00:1b:11:10:26:11
+  type      = n_802_1Q
+###[ 802.1Q ]###
+     prio      = 0
+     id        = 0
+     vlan      = 20
+     type      = IPv4
+###[ IP ]###
+        version   = 4
+        ihl       = None
+        tos       = 0x0
+        len       = None
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 1
+        proto     = igmp
+        chksum    = None
+        src       = 192.168.1.5
+        dst       = 224.0.0.2
+        \options   \
+         |###[ IP Option Router Alert ]###
+         |  copy_flag = 1
+         |  optclass  = control
+         |  option    = router_alert
+         |  length    = 4
+         |  alert     = router_shall_examine_packet
+###[ IGMP ]###
+           type      = Leave Group
+           mrcode    = 0
+           chksum    = None
+           gaddr     = 225.1.1.4
+
+2023-08-28 11:57:04,381: INFO: Sending out all flows
+2023-08-28 11:57:04,454: INFO: Done sending all flows
+2023-08-28 11:57:04,487: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: D-Link_10:26:11 (00:1b:11:10:26:11), Dst: IPv4mcast_02 (01:00:5e:00:00:02)
+    Destination: IPv4mcast_02 (01:00:5e:00:00:02)
+    Source: D-Link_10:26:11 (00:1b:11:10:26:11)
+    Type: 802.1Q Virtual LAN (0x8100)
+802.1Q Virtual LAN, PRI: 0, DEI: 0, ID: 20
+    000. .... .... .... = Priority: Best Effort (default) (0)
+    ...0 .... .... .... = DEI: Ineligible
+    .... 0000 0001 0100 = ID: 20
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 192.168.1.5, Dst: 224.0.0.2
+    0100 .... = Version: 4
+    .... 0110 = Header Length: 24 bytes (6)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 32
+    Identification: 0x0001 (1)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 1
+    Protocol: IGMP (2)
+    Header Checksum: 0x8327 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.168.1.5
+    Destination Address: 224.0.0.2
+    Options: (4 bytes), Router Alert
+Internet Group Management Protocol
+    [IGMP Version: 2]
+    Type: Leave Group (0x17)
+    Max Resp Time: 0.0 sec (0x00)
+    Checksum: 0x06fa [correct]
+    [Checksum Status: Good]
+    Multicast Address: 225.1.1.4
+
+```
+
+</p>
+</details>

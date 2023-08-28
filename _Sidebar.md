@@ -5,3 +5,5 @@
   * [ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#icmp)
   * [ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#arp)
   * [IGMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp)
+    * [IGMPv1](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v1)
+    * [IGMPv2](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v2)
