@@ -17,6 +17,8 @@ Detailed examples per module can be found under the [Examples](https://github.co
     * [IGMPv2](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v2)
     * [IGMPv3](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v3)
   * [Multicast](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#multicast)
+  * [VXLAN](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan)
+    * [VXLAN Inner ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-icmp)
 
 ## Issues & Enhancement
 

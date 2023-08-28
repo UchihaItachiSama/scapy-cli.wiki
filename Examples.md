@@ -68,6 +68,12 @@ For detailed examples per module, please refer to the module specific documentat
 - [ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#icmp)
 - [ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#arp)
 - [IGMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp)
+  - [IGMPv1](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v1)
+  - [IGMPv2](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v2)
+  - [IGMPv3](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#igmp-v3)
+- [Multicast](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#multicast)
+- [VXLAN](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan)
+  - [VXLAN Inner ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-icmp)
 
 ## ICMP
 
@@ -2140,3 +2146,293 @@ Data (64 bytes)
 
 </p>
 </details>
+
+## VXLAN
+
+### VXLAN Inner ICMP
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 5
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- Vxlan - Inner ICMP
+2 -- Vxlan - Inner UDP
+3 -- Vxlan - Inner TCP
+4 -- Vxlan - Inner ARP
+
+Enter your choice (1-3) > 1
+Generate random Vxlan ICMP Packet? (y/n) > y
+ICMP Type (req/reply) > req
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 12:41:35,200: INFO: Inner ICMP packet built
+2023-08-28 12:41:35,201: INFO: Vxlan ICMP Packet built
+###[ Ethernet ]###
+  dst       = 0d:30:87:12:39:ed
+  src       = c4:ca:2b:b1:f6:39
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     = DF
+     frag      = 0
+     ttl       = 99
+     proto     = udp
+     chksum    = None
+     src       = 192.162.13.74
+     dst       = 192.162.178.122
+     \options   \
+###[ UDP ]###
+        sport     = 54567
+        dport     = 4789
+        len       = None
+        chksum    = None
+###[ VXLAN ]###
+           flags     = Instance
+           reserved1 = 0
+           vni       = 0xac74a6
+           reserved2 = 0x0
+###[ Ethernet ]###
+              dst       = 86:20:71:ab:3d:b8
+              src       = f2:8e:7b:69:57:61
+              type      = IPv4
+###[ IP ]###
+                 version   = 4
+                 ihl       = None
+                 tos       = 0x0
+                 len       = None
+                 id        = 1
+                 flags     =
+                 frag      = 0
+                 ttl       = 58
+                 proto     = icmp
+                 chksum    = None
+                 src       = 172.29.136.163
+                 dst       = 172.26.193.124
+                 \options   \
+###[ ICMP ]###
+                    type      = echo-request
+                    code      = 0
+                    chksum    = None
+                    id        = 0x28e
+                    seq       = 0x0
+                    unused    = ''
+###[ Raw ]###
+                       load      = '\\xb4m\x16\x11\\x83\\x90Vp7jє\\x82\\x8b8@\\xd3pۍ\\x97\\x89\\xd6G\\xb0\\xc1A\\xd2\\xf1Gy\n\\xff\\x86J(1\x14\\xcd\\xe2\\xf4\\xdcht\\x84\x00\\xda\\xea\x03\\x87\\xd4\\xe2\\xd7\x046\\xce%\\xaf95\\x9d\\x838\\xb7'
+
+2023-08-28 12:41:35,203: INFO: Sending out all flows
+2023-08-28 12:41:35,263: INFO: Done sending all flows
+2023-08-28 12:41:35,299: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: AristaNe_b1:f6:39 (c4:ca:2b:b1:f6:39), Dst: 0d:30:87:12:39:ed (0d:30:87:12:39:ed)
+Internet Protocol Version 4, Src: 192.162.13.74, Dst: 192.162.178.122
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 142
+    Identification: 0x0001 (1)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 99
+    Protocol: UDP (17)
+    Header Checksum: 0xd654 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 192.162.13.74
+    Destination Address: 192.162.178.122
+User Datagram Protocol, Src Port: 54567, Dst Port: 4789
+Virtual eXtensible Local Area Network
+    Flags: 0x0800, VXLAN Network ID (VNI)
+    Group Policy ID: 0
+    VXLAN Network Identifier (VNI): 11302054
+    Reserved: 0
+Ethernet II, Src: f2:8e:7b:69:57:61 (f2:8e:7b:69:57:61), Dst: 86:20:71:ab:3d:b8 (86:20:71:ab:3d:b8)
+Internet Protocol Version 4, Src: 172.29.136.163, Dst: 172.26.193.124
+Internet Control Message Protocol
+```
+
+</p>
+</details>
+
+> Manual packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Load PCAP File
+7 -- Exit
+
+Enter your choice (1-7): 5
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- Vxlan - Inner ICMP
+2 -- Vxlan - Inner UDP
+3 -- Vxlan - Inner TCP
+4 -- Vxlan - Inner ARP
+
+Enter your choice (1-3) > 1
+Generate random Vxlan ICMP Packet? (y/n) > n
+ICMP Type (req/reply) > req
+Inner Source MAC (de:ad:be:ef:ca:fe) > 00:00:5e:00:53:65
+Inner Destination MAC > 00:00:5e:00:53:66
+Inner Source IP > 192.168.12.101
+Inner Destination IP > 192.168.12.102
+Inner TTL > 55
+Outer Source MAC (de:ad:be:af:ca:fe) > 00:00:5e:00:53:11
+Outer Destination MAC > 00:00:5e:00:53:22
+Outer Source IP > 1.1.1.1
+Outer Destination IP > 2.2.2.2
+Outer UDP Source Port > 38139
+Outer UDP Destination Port (default 4789) >
+VNI > 1001
+Count (c for continous) > 5
+Source Interface > et48
+2023-08-28 12:48:49,238: INFO: Inner ICMP packet built
+2023-08-28 12:48:49,238: INFO: Vxlan ICMP Packet built
+###[ Ethernet ]###
+  dst       = 00:00:5e:00:53:22
+  src       = 00:00:5e:00:53:11
+  type      = IPv4
+###[ IP ]###
+     version   = 4
+     ihl       = None
+     tos       = 0x0
+     len       = None
+     id        = 1
+     flags     = DF
+     frag      = 0
+     ttl       = 206
+     proto     = udp
+     chksum    = None
+     src       = 1.1.1.1
+     dst       = 2.2.2.2
+     \options   \
+###[ UDP ]###
+        sport     = 38139
+        dport     = 4789
+        len       = None
+        chksum    = None
+###[ VXLAN ]###
+           flags     = Instance
+           reserved1 = 0
+           vni       = 0x3e9
+           reserved2 = 0x0
+###[ Ethernet ]###
+              dst       = 00:00:5e:00:53:66
+              src       = 00:00:5e:00:53:65
+              type      = IPv4
+###[ IP ]###
+                 version   = 4
+                 ihl       = None
+                 tos       = 0x0
+                 len       = None
+                 id        = 1
+                 flags     =
+                 frag      = 0
+                 ttl       = 55
+                 proto     = icmp
+                 chksum    = None
+                 src       = 192.168.12.101
+                 dst       = 192.168.12.102
+                 \options   \
+###[ ICMP ]###
+                    type      = echo-request
+                    code      = 0
+                    chksum    = None
+                    id        = 0x32e
+                    seq       = 0x0
+                    unused    = ''
+###[ Raw ]###
+                       load      = 'U\\x9aVA\x0ea\x14\x06\\xdb\\xefR\x03\\xdaΦ\\xb2\\xbc\\x9c\x07Z\\xb2"\\xfdu\\xb2\\xe3\\xa1\\xebKZa0/*\'rl\\x91\\x8f^eT^5\x02\\xf9KhM\\x86S^\\xc9!\\x9c\\xab0\\xed_F\\xf4\\x94i\\x90'
+
+2023-08-28 12:48:49,240: INFO: Sending out all flows
+2023-08-28 12:48:49,286: INFO: Done sending all flows
+2023-08-28 12:48:49,319: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ICANNIAN_00:53:11 (00:00:5e:00:53:11), Dst: ICANNIAN_00:53:22 (00:00:5e:00:53:22)
+Internet Protocol Version 4, Src: 1.1.1.1, Dst: 2.2.2.2
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 142
+    Identification: 0x0001 (1)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 206
+    Protocol: UDP (17)
+    Header Checksum: 0xa658 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 1.1.1.1
+    Destination Address: 2.2.2.2
+User Datagram Protocol, Src Port: 38139, Dst Port: 4789
+Virtual eXtensible Local Area Network
+    Flags: 0x0800, VXLAN Network ID (VNI)
+    Group Policy ID: 0
+    VXLAN Network Identifier (VNI): 1001
+    Reserved: 0
+Ethernet II, Src: ICANNIAN_00:53:65 (00:00:5e:00:53:65), Dst: ICANNIAN_00:53:66 (00:00:5e:00:53:66)
+Internet Protocol Version 4, Src: 192.168.12.101, Dst: 192.168.12.102
+Internet Control Message Protocol
+
+```
+
+</p>
+</details>
+
