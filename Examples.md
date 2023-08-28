@@ -3271,8 +3271,14 @@ Address Resolution Protocol (reply)
 
 ## Load PCAP File
 
-This module allows users to load packets from a packet cpature file on disk and then edit and replay the packets from an interface.
+This module allows users to load packets from a packet capture file on disk and then edit and replay those packets from an interface.
+
 *Provide the abosolute path to the capture file being loaded.*
+
+Currently this module supports only basic fields which can be modified:
+
+- Source & Destination MAC
+- Source & Destination IP
 
 > Edit and replay - Specific IP Flows
 
