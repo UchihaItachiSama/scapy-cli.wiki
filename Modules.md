@@ -2,7 +2,7 @@
 
 Currently following packet generation modules are available.
 
-| Module | Sub-modules | Random packet</br generation | VLAN Tagging | Multiple Flows | Class of Service (CoS)</br> marking |
+| Module | Sub-modules | Random packet</br> generation | VLAN Tagging | Multiple Flows | Class of Service (CoS)</br> marking |
 | ------ | ----------- | :-------------------------: | :------------: | :--------------: | :--------------------------: |
 | ICMP | <ul><li>Request</li><li>Response</li></ul> | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | ARP | <ul><li>Request</li><li>Reply</li></ul> | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
