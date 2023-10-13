@@ -86,6 +86,8 @@ For detailed examples per module, please refer to the module specific documentat
   - [VXLAN Inner ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-arp)
 - [Load PCAP File](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#load-pcap-file)
 - [Class of Service (CoS) marking](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#class-of-service-cos-marking)
+- [Pause Frames (802.3x)](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#pause-frames-8023x)
+- [Priority Flow Control (802.1Qbb)](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#priority-flow-control-8021qbb)
 
 ## ICMP
 
