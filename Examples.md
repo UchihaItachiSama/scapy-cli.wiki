@@ -3715,3 +3715,399 @@ Internet Control Message Protocol
 
 </p>
 </details>
+
+## Pause Frames (802.3x)
+
+This module allows users to craft and send Ethernet Pause Frames (802.3x). The destination MAC is the 48-bit reserved multicast address of `01:80:C2:00:00:01`
+
+The Pause time can be specified by user. The pause time is measured in units of pause `quanta`, where each quanta is equal to 512 bit times. The range is from 0 to 65535. A pause frame with a pause quanta of 0 indicates a resume frame to restart the paused traffic.
+
+> Random Pause Frame generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- Load PCAP File
+9 -- Exit
+
+Enter your choice (1-9): 6
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.3x Pause Frame? (y/n) > y
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:00:20,368: INFO: 802.3x Pause Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = 20:65:cb:58:5c:ea
+  type      = 0x8808
+###[ MACControlPause ]###
+     _op_code  = 1
+     pause_time= 7448
+
+2023-10-13 13:00:20,369: INFO: Sending out all flows
+2023-10-13 13:00:20,430: INFO: Done sending all flows
+2023-10-13 13:00:20,472: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: 20:65:cb:58:5c:ea (20:65:cb:58:5c:ea), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: 20:65:cb:58:5c:ea (20:65:cb:58:5c:ea)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Pause (0x0001)
+    pause_time: 7448
+```
+
+</p>
+</details>
+
+
+> Manual Pause Frame with Time in Quanta 4660
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- Load PCAP File
+9 -- Exit
+
+Enter your choice (1-9): 6
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.3x Pause Frame? (y/n) > n
+Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
+Time in Quanta (0-65535) > 4660
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:05:15,487: INFO: 802.3x Pause Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = ba:ad:be:ef:ca:fe
+  type      = 0x8808
+###[ MACControlPause ]###
+     _op_code  = 1
+     pause_time= 4660
+
+2023-10-13 13:05:15,488: INFO: Sending out all flows
+2023-10-13 13:05:15,550: INFO: Done sending all flows
+2023-10-13 13:05:15,593: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Pause (0x0001)
+    pause_time: 4660
+```
+
+</p>
+</details>
+
+## Priority Flow Control (802.1Qbb)
+
+This module allows users to craft and send Priority Flow Control (802.1Qbb) frames. The destination MAC is the 48-bit reserved multicast address of `01:80:C2:00:00:01`
+
+The Pause time can be specified by user. The pause time is measured in units of pause `quanta`, where each quanta is equal to 512 bit times. The range is from 0 to 65535. A pause frame with a pause quanta of 0 indicates a resume frame to restart the paused traffic.
+
+In PFC pause time in quanta can be specified for each of eight priority classes separately.
+
+By default generated PFC, will have all Classes disabled with Quanta value set to zero (0). User can provide input which class to enable and the Quanta value for the respective class.
+
+> Random PFC generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- Load PCAP File
+9 -- Exit
+
+Enter your choice (1-9): 7
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.1Qbb PFC Frame? (y/n) > y
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:13:20,154: INFO: 802.1Qbb PFC Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = 28:fe:65:ff:28:23
+  type      = 0x8808
+###[ Raw ]###
+     load      = '\x01\x01\x00H\x00\x00\x00\x00\x00\x00@6\x00\x00\x00\x00u\\x97\x00\x00'
+###[ Padding ]###
+        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+2023-10-13 13:13:20,154: INFO: Sending out all flows
+2023-10-13 13:13:20,214: INFO: Done sending all flows
+2023-10-13 13:13:20,257: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: DongGuan_ff:28:23 (28:fe:65:ff:28:23), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: DongGuan_ff:28:23 (28:fe:65:ff:28:23)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
+    CBFC Class Enable Vector: 0x0048, C3, C6
+        .... .... .... ...0 = C0: False
+        .... .... .... ..0. = C1: False
+        .... .... .... .0.. = C2: False
+        .... .... .... 1... = C3: True
+        .... .... ...0 .... = C4: False
+        .... .... ..0. .... = C5: False
+        .... .... .1.. .... = C6: True
+        .... .... 0... .... = C7: False
+    CBFC Class Pause Times
+        C0: 0
+        C1: 0
+        C2: 0
+        C3: 16438
+        C4: 0
+        C5: 0
+        C6: 30103
+        C7: 0
+```
+
+
+
+</p>
+</details>
+
+> Manual PFC with default Class and Quanta values
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- Load PCAP File
+9 -- Exit
+
+Enter your choice (1-9): 7
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.1Qbb PFC Frame? (y/n) > n
+Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
+Enable Pause for Class (C0-C7) >
+Time in Quanta for Class (0-65535) >
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:15:14,373: INFO: 802.1Qbb PFC Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = ba:ad:be:ef:ca:fe
+  type      = 0x8808
+###[ Raw ]###
+     load      = '\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+###[ Padding ]###
+        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+2023-10-13 13:15:14,374: INFO: Sending out all flows
+2023-10-13 13:15:14,434: INFO: Done sending all flows
+2023-10-13 13:15:14,477: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
+    CBFC Class Enable Vector: 0x0000
+        .... .... .... ...0 = C0: False
+        .... .... .... ..0. = C1: False
+        .... .... .... .0.. = C2: False
+        .... .... .... 0... = C3: False
+        .... .... ...0 .... = C4: False
+        .... .... ..0. .... = C5: False
+        .... .... .0.. .... = C6: False
+        .... .... 0... .... = C7: False
+    CBFC Class Pause Times
+        C0: 0
+        C1: 0
+        C2: 0
+        C3: 0
+        C4: 0
+        C5: 0
+        C6: 0
+        C7: 0
+```
+
+</p>
+</details>
+
+> Manual PFC with Priority Flow Control Enabled for Class 1, 3, 5 and 7
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- Load PCAP File
+9 -- Exit
+
+Enter your choice (1-9): 7
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.1Qbb PFC Frame? (y/n) > n
+Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
+Enable Pause for Class (C0-C7) > C1,C3,C5,C7
+Time in Quanta for Class (0-65535) > 100,4660,65535,0
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:18:14,575: INFO: 802.1Qbb PFC Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = ba:ad:be:ef:ca:fe
+  type      = 0x8808
+###[ Raw ]###
+     load      = '\x01\x01\x00\\xaa\x00\x00\x00d\x00\x00\x124\x00\x00\\xff\\xff\x00\x00\x00\x00'
+###[ Padding ]###
+        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+2023-10-13 13:18:14,576: INFO: Sending out all flows
+2023-10-13 13:18:14,634: INFO: Done sending all flows
+2023-10-13 13:18:14,676: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
+    CBFC Class Enable Vector: 0x00aa, C1, C3, C5, C7
+        .... .... .... ...0 = C0: False
+        .... .... .... ..1. = C1: True
+        .... .... .... .0.. = C2: False
+        .... .... .... 1... = C3: True
+        .... .... ...0 .... = C4: False
+        .... .... ..1. .... = C5: True
+        .... .... .0.. .... = C6: False
+        .... .... 1... .... = C7: True
+    CBFC Class Pause Times
+        C0: 0
+        C1: 100
+        C2: 0
+        C3: 4660
+        C4: 0
+        C5: 65535
+        C6: 0
+        C7: 0
+```
+
+</p>
+</details>
