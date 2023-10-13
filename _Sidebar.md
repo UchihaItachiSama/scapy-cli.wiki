@@ -14,7 +14,7 @@
     * [VXLAN Inner UDP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-udp)
     * [VXLAN Inner TCP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-tcp)
     * [VXLAN Inner ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-arp)
-  * [Pause Frames (802.3x)]
-  * [Priority Flow Control (802.1Qbb)]
   * [Load PCAP File](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#load-pcap-file)
   * [Class of Service (CoS) marking](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#class-of-service-cos-marking)
+  * [Pause Frames (802.3x)](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#pause-frames-8023x)
+  * [Priority Flow Control (802.1Qbb)](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#priority-flow-control-8021qbb)

@@ -16,10 +16,12 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- Load PCAP File
+9 -- Exit
 
-Enter your choice (1-7):
+Enter your choice (1-9):
 ```
 
 For example to invoke the VXLAN module
@@ -42,11 +44,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- Load PCAP File
+9 -- Exit
 
-Enter your choice (1-7): 5
-Enter the number of flows > 2
+Enter your choice (1-9): 5
+Enter the number of flows > 1
 
 Building flow number [ 1 ]:
 
@@ -58,7 +62,10 @@ Packet Type:
 4 -- Vxlan - Inner ARP
 
 Enter your choice (1-3) > 1
-Generate random Vxlan ICMP Packet? (y/n) >
+Generate random Vxlan ICMP Packet? (y/n) > y
+ICMP Type (req/reply) > req
+Count (c for continous) > 5
+Source Interface > et4
 ```
 
 For detailed examples per module, please refer to the module specific documentation.
