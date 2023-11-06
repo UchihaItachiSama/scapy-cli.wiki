@@ -45,7 +45,8 @@ Enter your choice (1-9):
 ```
 
 </br>
-Alternatively to install scapy without pip
+
+## Install scapy without pip
 
 - Clone the Scapy [GitHub](https://github.com/secdev/scapy/) repo or download the [zipped](https://github.com/secdev/scapy/releases) release package file to the system.
 
