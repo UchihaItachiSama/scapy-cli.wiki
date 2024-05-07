@@ -18,10 +18,11 @@ Scapy based packet generator
 5 -- VXLAN
 6 -- Pause Frame
 7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-9):
+Enter your choice (1-10): 
 ```
 
 For example to invoke the VXLAN module
@@ -46,10 +47,11 @@ Scapy based packet generator
 5 -- VXLAN
 6 -- Pause Frame
 7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-9): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -84,10 +86,17 @@ For detailed examples per module, please refer to the module specific documentat
   - [VXLAN Inner UDP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-udp)
   - [VXLAN Inner TCP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-tcp)
   - [VXLAN Inner ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#vxlan-inner-arp)
-- [Load PCAP File](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#load-pcap-file)
-- [Class of Service (CoS) marking](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#class-of-service-cos-marking)
 - [Pause Frames (802.3x)](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#pause-frames-8023x)
 - [Priority Flow Control (802.1Qbb)](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#priority-flow-control-8021qbb)
+  - [MPLS](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#mpls)
+    - [MPLS Inner ICMP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#mpls-inner-icmp)
+    - [MPLS Inner UDP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#mpls-inner-udp)
+    - [MPLS Inner TCP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#mpls-inner-tcp)
+    - [MPLS Inner ARP](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#mpls-inner-arp)
+  - [Load PCAP File](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#load-pcap-file)
+- [Load PCAP File](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#load-pcap-file)
+- [Class of Service (CoS) marking](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#class-of-service-cos-marking)
+- [Pseudowire Control Word (PCW) marking](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples#pseudowire-controlword-marking)
 
 ## ICMP
 
@@ -124,10 +133,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 1
+Enter your choice (1-10): 1
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -230,10 +242,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 1
+Enter your choice (1-10): 1
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -378,10 +393,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 2
+Enter your choice (1-10): 2
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -457,10 +475,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 2
+Enter your choice (1-10): 2
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -579,10 +600,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -692,10 +716,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -819,10 +846,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -934,10 +964,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1058,10 +1091,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1174,10 +1210,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1303,10 +1342,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1430,10 +1472,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1558,10 +1603,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1688,10 +1736,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1835,10 +1886,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 3
+Enter your choice (1-10): 3
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -1974,10 +2028,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 4
+Enter your choice (1-10): 4
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -2067,10 +2124,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 4
+Enter your choice (1-10): 4
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -2181,10 +2241,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -2317,10 +2380,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -2468,10 +2534,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -2604,10 +2673,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -2754,10 +2826,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -2892,10 +2967,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -3045,10 +3123,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -3163,10 +3244,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 5
+Enter your choice (1-10): 5
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -3279,6 +3363,1362 @@ Address Resolution Protocol (reply)
 </p>
 </details>
 
+## Pause Frames (802.3x)
+
+This module allows users to craft and send Ethernet Pause Frames (802.3x). The destination MAC is the 48-bit reserved multicast address of `01:80:C2:00:00:01`
+
+The Pause time can be specified by user. The pause time is measured in units of pause `quanta`, where each quanta is equal to 512 bit times. The range is from 0 to 65535. A pause frame with a pause quanta of 0 indicates a resume frame to restart the paused traffic.
+
+> Random Pause Frame generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 6
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.3x Pause Frame? (y/n) > y
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:00:20,368: INFO: 802.3x Pause Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = 20:65:cb:58:5c:ea
+  type      = 0x8808
+###[ MACControlPause ]###
+     _op_code  = 1
+     pause_time= 7448
+
+2023-10-13 13:00:20,369: INFO: Sending out all flows
+2023-10-13 13:00:20,430: INFO: Done sending all flows
+2023-10-13 13:00:20,472: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: 20:65:cb:58:5c:ea (20:65:cb:58:5c:ea), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: 20:65:cb:58:5c:ea (20:65:cb:58:5c:ea)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Pause (0x0001)
+    pause_time: 7448
+```
+
+</p>
+</details>
+
+
+> Manual Pause Frame with Time in Quanta 4660
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 6
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.3x Pause Frame? (y/n) > n
+Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
+Time in Quanta (0-65535) > 4660
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:05:15,487: INFO: 802.3x Pause Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = ba:ad:be:ef:ca:fe
+  type      = 0x8808
+###[ MACControlPause ]###
+     _op_code  = 1
+     pause_time= 4660
+
+2023-10-13 13:05:15,488: INFO: Sending out all flows
+2023-10-13 13:05:15,550: INFO: Done sending all flows
+2023-10-13 13:05:15,593: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Pause (0x0001)
+    pause_time: 4660
+```
+
+</p>
+</details>
+
+## Priority Flow Control (802.1Qbb)
+
+This module allows users to craft and send Priority Flow Control (802.1Qbb) frames. The destination MAC is the 48-bit reserved multicast address of `01:80:C2:00:00:01`
+
+The Pause time can be specified by user. The pause time is measured in units of pause `quanta`, where each quanta is equal to 512 bit times. The range is from 0 to 65535. A pause frame with a pause quanta of 0 indicates a resume frame to restart the paused traffic.
+
+In PFC pause time in quanta can be specified for each of eight priority classes separately.
+
+By default generated PFC, will have all Classes disabled with Quanta value set to zero (0). User can provide input which class to enable and the Quanta value for the respective class.
+
+> Random PFC generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 7
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.1Qbb PFC Frame? (y/n) > y
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:13:20,154: INFO: 802.1Qbb PFC Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = 28:fe:65:ff:28:23
+  type      = 0x8808
+###[ Raw ]###
+     load      = '\x01\x01\x00H\x00\x00\x00\x00\x00\x00@6\x00\x00\x00\x00u\\x97\x00\x00'
+###[ Padding ]###
+        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+2023-10-13 13:13:20,154: INFO: Sending out all flows
+2023-10-13 13:13:20,214: INFO: Done sending all flows
+2023-10-13 13:13:20,257: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: DongGuan_ff:28:23 (28:fe:65:ff:28:23), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: DongGuan_ff:28:23 (28:fe:65:ff:28:23)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
+    CBFC Class Enable Vector: 0x0048, C3, C6
+        .... .... .... ...0 = C0: False
+        .... .... .... ..0. = C1: False
+        .... .... .... .0.. = C2: False
+        .... .... .... 1... = C3: True
+        .... .... ...0 .... = C4: False
+        .... .... ..0. .... = C5: False
+        .... .... .1.. .... = C6: True
+        .... .... 0... .... = C7: False
+    CBFC Class Pause Times
+        C0: 0
+        C1: 0
+        C2: 0
+        C3: 16438
+        C4: 0
+        C5: 0
+        C6: 30103
+        C7: 0
+```
+
+
+
+</p>
+</details>
+
+> Manual PFC with default Class and Quanta values
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 7
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.1Qbb PFC Frame? (y/n) > n
+Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
+Enable Pause for Class (C0-C7) >
+Time in Quanta for Class (0-65535) >
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:15:14,373: INFO: 802.1Qbb PFC Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = ba:ad:be:ef:ca:fe
+  type      = 0x8808
+###[ Raw ]###
+     load      = '\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+###[ Padding ]###
+        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+2023-10-13 13:15:14,374: INFO: Sending out all flows
+2023-10-13 13:15:14,434: INFO: Done sending all flows
+2023-10-13 13:15:14,477: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
+    CBFC Class Enable Vector: 0x0000
+        .... .... .... ...0 = C0: False
+        .... .... .... ..0. = C1: False
+        .... .... .... .0.. = C2: False
+        .... .... .... 0... = C3: False
+        .... .... ...0 .... = C4: False
+        .... .... ..0. .... = C5: False
+        .... .... .0.. .... = C6: False
+        .... .... 0... .... = C7: False
+    CBFC Class Pause Times
+        C0: 0
+        C1: 0
+        C2: 0
+        C3: 0
+        C4: 0
+        C5: 0
+        C6: 0
+        C7: 0
+```
+
+</p>
+</details>
+
+> Manual PFC with Priority Flow Control Enabled for Class 1, 3, 5 and 7
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 7
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Random 802.1Qbb PFC Frame? (y/n) > n
+Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
+Enable Pause for Class (C0-C7) > C1,C3,C5,C7
+Time in Quanta for Class (0-65535) > 100,4660,65535,0
+Count (c for continous) > 5
+Source Interface > et4
+2023-10-13 13:18:14,575: INFO: 802.1Qbb PFC Frame built
+###[ Ethernet ]###
+  dst       = 01:80:c2:00:00:01
+  src       = ba:ad:be:ef:ca:fe
+  type      = 0x8808
+###[ Raw ]###
+     load      = '\x01\x01\x00\\xaa\x00\x00\x00d\x00\x00\x124\x00\x00\\xff\\xff\x00\x00\x00\x00'
+###[ Padding ]###
+        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+2023-10-13 13:18:14,576: INFO: Sending out all flows
+2023-10-13 13:18:14,634: INFO: Done sending all flows
+2023-10-13 13:18:14,676: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
+    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
+    Type: MAC Control (0x8808)
+MAC Control
+    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
+    CBFC Class Enable Vector: 0x00aa, C1, C3, C5, C7
+        .... .... .... ...0 = C0: False
+        .... .... .... ..1. = C1: True
+        .... .... .... .0.. = C2: False
+        .... .... .... 1... = C3: True
+        .... .... ...0 .... = C4: False
+        .... .... ..1. .... = C5: True
+        .... .... .0.. .... = C6: False
+        .... .... 1... .... = C7: True
+    CBFC Class Pause Times
+        C0: 0
+        C1: 100
+        C2: 0
+        C3: 4660
+        C4: 0
+        C5: 65535
+        C6: 0
+        C7: 0
+```
+
+</p>
+</details>
+
+## MPLS
+
+### MPLS Inner ICMP
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 1
+Generate random MPLS ICMP Packet? (y/n) > y
+ICMP Type (req/reply) > req
+Count (c for continous) > 1
+Source Interface > en0
+No. of MPLS labels (maximum = 10) > 1
+2024-05-07 22:19:49,557: INFO: Inner ICMP packet built
+2024-05-07 22:19:49,557: INFO: MPLS ICMP Packet built
+###[ Ethernet ]### 
+  dst       = 6f:61:9f:6c:e0:0d
+  src       = 60:3e:5f:53:d6:4f
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 189926
+     cos       = 0
+     s         = 1
+     ttl       = 255
+###[ Ethernet ]### 
+        dst       = 55:9c:e8:a6:01:5a
+        src       = 1f:27:a5:85:b3:c7
+        type      = IPv4
+###[ IP ]### 
+           version   = 4
+           ihl       = None
+           tos       = 0x0
+           len       = None
+           id        = 1
+           flags     = 
+           frag      = 0
+           ttl       = 36
+           proto     = icmp
+           chksum    = None
+           src       = 172.30.216.36
+           dst       = 172.22.2.209
+           \options   \
+###[ ICMP ]### 
+              type      = echo-request
+              code      = 0
+              chksum    = None
+              id        = 0x42a
+              seq       = 0x0
+              unused    = ''
+###[ Raw ]### 
+                 load      = '\\xdb\x19L\\x931\\xe2m&\\xddjI\\x89G\\xb0\x11\x0c\\xc4\\xe83\\xe8\\xd4\x13\\\x1a\\xd9\x0b=d~\\xcdQ\x1b_\\x9c\x00UB\x19\\xfb{\\x95X\x14\\xcf1,\\xf7P\\xb5\\x81\\xc5\\xd8d\\xcf\x08\x07N\\xd1\x13z'
+
+2024-05-07 22:19:49,560: INFO: Sending out all flows
+2024-05-07 22:19:54,563: INFO: Done sending all flows
+2024-05-07 22:19:54,572: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: Apple_53:d6:4f (60:3e:5f:53:d6:4f), Dst: 6f:61:9f:6c:e0:0d (6f:61:9f:6c:e0:0d)
+    Destination: 6f:61:9f:6c:e0:0d (6f:61:9f:6c:e0:0d)
+    Source: Apple_53:d6:4f (60:3e:5f:53:d6:4f)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 189926, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: 1f:27:a5:85:b3:c7 (1f:27:a5:85:b3:c7), Dst: 55:9c:e8:a6:01:5a (55:9c:e8:a6:01:5a)
+    Destination: 55:9c:e8:a6:01:5a (55:9c:e8:a6:01:5a)
+    Source: 1f:27:a5:85:b3:c7 (1f:27:a5:85:b3:c7)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 172.30.216.36, Dst: 172.22.2.209
+Internet Control Message Protocol
+```
+
+</p>
+</details>
+
+> Manual packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 1
+Generate random MPLS ICMP Packet? (y/n) > n
+ICMP Type (req/reply) > reply
+Inner Source MAC (de:ad:be:ef:ca:fe) > 00:12:cd:34:dd:ed    
+Inner Destination MAC > 00:19:22:32:aa:11
+Inner Source IP > 1.1.1.1
+Inner Destination IP > 2.2.2.2
+Inner TTL > 8
+Outer Source MAC (de:ad:be:af:ca:fe) > 33:aa:a1:23:21:ff
+Outer Destination MAC > 33:33:00:00:01:01
+Labels in comma delimited form (Top to Bottom) > 34445,983,2222
+Control Word (y/n) > n
+Count (c for continous) > 1
+Source Interface > en0
+2024-05-07 22:26:45,470: INFO: Inner ICMP packet built
+2024-05-07 22:26:45,471: INFO: MPLS ICMP Packet built
+###[ Ethernet ]### 
+  dst       = 33:33:00:00:01:01
+  src       = 33:aa:a1:23:21:ff
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 34445
+     cos       = 0
+     s         = 0
+     ttl       = 255
+###[ MPLS ]### 
+        label     = 983
+        cos       = 0
+        s         = 0
+        ttl       = 255
+###[ MPLS ]### 
+           label     = 2222
+           cos       = 0
+           s         = 1
+           ttl       = 255
+###[ Ethernet ]### 
+              dst       = 00:19:22:32:aa:11
+              src       = 00:12:cd:34:dd:ed
+              type      = IPv4
+###[ IP ]### 
+                 version   = 4
+                 ihl       = None
+                 tos       = 0x0
+                 len       = None
+                 id        = 1
+                 flags     = 
+                 frag      = 0
+                 ttl       = 8
+                 proto     = icmp
+                 chksum    = None
+                 src       = 1.1.1.1
+                 dst       = 2.2.2.2
+                 \options   \
+###[ ICMP ]### 
+                    type      = echo-reply
+                    code      = 0
+                    chksum    = None
+                    id        = 0x2ac
+                    seq       = 0x0
+                    unused    = ''
+###[ Raw ]### 
+                       load      = '\\xd2z\\xe7\x1d\x18\\x9e\x10\\xff\x19\x18\\x87@\\xc0\\xf0$\\xc3,I\\xd0?\\xda\x1b\\xdaQ\\xb8#^\\xdb\x0f\\xee\\xed\\x97uRK2\\xea\\xd7\\xec\\xce\\xfcj\x01\\x9d\\xa2\\xa3\\x9cO#O\\x9e\\xcd\\xff*\\x99\x10@\\xe2\\xed|9\x1b\\Z'
+
+2024-05-07 22:26:45,472: INFO: Sending out all flows
+2024-05-07 22:26:50,367: INFO: Done sending all flows
+2024-05-07 22:26:50,377: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: 33:aa:a1:23:21:ff (33:aa:a1:23:21:ff), Dst: IPv6mcast_01:01 (33:33:00:00:01:01)
+    Destination: IPv6mcast_01:01 (33:33:00:00:01:01)
+    Source: 33:aa:a1:23:21:ff (33:aa:a1:23:21:ff)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 34445, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 983, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 2222, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: ASEM_34:dd:ed (00:12:cd:34:dd:ed), Dst: CMComandosLi_32:aa:11 (00:19:22:32:aa:11)
+    Destination: CMComandosLi_32:aa:11 (00:19:22:32:aa:11)
+    Source: ASEM_34:dd:ed (00:12:cd:34:dd:ed)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 1.1.1.1, Dst: 2.2.2.2
+Internet Control Message Protocol
+
+```
+
+</p>
+</details>
+
+### MPLS Inner UDP
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 2
+Generate random MPLS UDP Packet? (y/n) > y
+Count (c for continous) > 1
+Source Interface > en0
+No. of MPLS labels (maximum = 10) > 3
+2024-05-07 22:28:49,431: INFO: Inner UDP packet built
+2024-05-07 22:28:49,432: INFO: MPLS UDP Packet built
+###[ Ethernet ]### 
+  dst       = 67:01:31:b7:55:a5
+  src       = 60:3e:5f:53:d6:4f
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 124746
+     cos       = 0
+     s         = 0
+     ttl       = 255
+###[ MPLS ]### 
+        label     = 556096
+        cos       = 0
+        s         = 0
+        ttl       = 255
+###[ MPLS ]### 
+           label     = 312762
+           cos       = 0
+           s         = 1
+           ttl       = 255
+###[ Ethernet ]### 
+              dst       = b5:95:9c:6d:20:32
+              src       = 8b:8e:e4:63:d9:ac
+              type      = IPv4
+###[ IP ]### 
+                 version   = 4
+                 ihl       = None
+                 tos       = 0x0
+                 len       = None
+                 id        = 1
+                 flags     = 
+                 frag      = 0
+                 ttl       = 37
+                 proto     = udp
+                 chksum    = None
+                 src       = 172.20.194.179
+                 dst       = 172.26.160.3
+                 \options   \
+###[ UDP ]### 
+                    sport     = 58570
+                    dport     = 58570
+                    len       = None
+                    chksum    = None
+###[ Raw ]### 
+                       load      = '\x04\\xfb\\xd2!\\xa2\rbm\\x8f,rЕ\\xadIww\\x897\\x8a\\xeaG\\xc9\\xe3\\xf0\\x87T\\xf8\x10)M\\x85\\xe0%`d\x02\x05"#[5$<\\xa6\\xd3c\\x92\\xb79\\x81\\xb6Z>+\\xb9\\xc0\\x8d8?%\x1f8'
+
+2024-05-07 22:28:49,433: INFO: Sending out all flows
+2024-05-07 22:28:54,244: INFO: Done sending all flows
+2024-05-07 22:28:54,255: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: Apple_53:d6:4f (60:3e:5f:53:d6:4f), Dst: 67:01:31:b7:55:a5 (67:01:31:b7:55:a5)
+    Destination: 67:01:31:b7:55:a5 (67:01:31:b7:55:a5)
+    Source: Apple_53:d6:4f (60:3e:5f:53:d6:4f)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 124746, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 556096, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 312762, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: 8b:8e:e4:63:d9:ac (8b:8e:e4:63:d9:ac), Dst: b5:95:9c:6d:20:32 (b5:95:9c:6d:20:32)
+    Destination: b5:95:9c:6d:20:32 (b5:95:9c:6d:20:32)
+    Source: 8b:8e:e4:63:d9:ac (8b:8e:e4:63:d9:ac)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 172.20.194.179, Dst: 172.26.160.3
+User Datagram Protocol, Src Port: 58570, Dst Port: 58570
+Data (64 bytes)
+
+```
+
+</p>
+</details>
+
+> Manual packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 2
+Generate random MPLS UDP Packet? (y/n) > n
+Inner Source MAC (de:ad:be:ef:ca:fe) > 00:12:cd:34:dd:ed  
+Inner Destination MAC > 00:44:24:11:73:22  
+Inner Source IP > 1.1.1.1
+Inner Destination IP > 2.2.2.2
+Inner UDP Source Port > 3122
+Inner UDP Destination Port > 433
+Outer Source MAC (de:ad:be:af:ca:fe) > d0:11:33:23:43:ff
+Outer Destination MAC > 43:33:01:01:01:01
+Labels in comma delimited form (Top to Bottom) > 934622
+Control Word (y/n) > n
+Count (c for continous) > 1
+Source Interface > en0
+2024-05-07 22:33:07,313: INFO: Inner UDP packet built
+2024-05-07 22:33:07,314: INFO: MPLS UDP Packet built
+###[ Ethernet ]### 
+  dst       = 43:33:01:01:01:01
+  src       = d0:11:33:23:43:ff
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 934622
+     cos       = 0
+     s         = 1
+     ttl       = 255
+###[ Ethernet ]### 
+        dst       = 00:44:24:11:73:22
+        src       = 00:12:cd:34:dd:ed  
+        type      = IPv4
+###[ IP ]### 
+           version   = 4
+           ihl       = None
+           tos       = 0x0
+           len       = None
+           id        = 1
+           flags     = 
+           frag      = 0
+           ttl       = 181
+           proto     = udp
+           chksum    = None
+           src       = 1.1.1.1
+           dst       = 2.2.2.2
+           \options   \
+###[ UDP ]### 
+              sport     = vtr_emulator
+              dport     = nnsp
+              len       = None
+              chksum    = None
+###[ Raw ]### 
+                 load      = '.\x0b=>\\x97\\x958\\xc5f1O\\xa7\\xbb\x1d|\\xb0\\xac\\xe6PZ\no\\x88v212\\xd7\\xf8~\\x81\\xbf\x05\\x91\\xdc \\x8d{\\x9c\\xd5\\xe4\\x91J}g\\x9f\\xf1\\JZ~,\\xad\\x8a,\\xf3\\xbe\\xe0ee\\x9a'
+
+2024-05-07 22:33:07,315: INFO: Sending out all flows
+2024-05-07 22:33:12,213: INFO: Done sending all flows
+2024-05-07 22:33:12,224: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: d0:11:33:23:43:ff (d0:11:33:23:43:ff), Dst: 43:33:01:01:01:01 (43:33:01:01:01:01)
+    Destination: 43:33:01:01:01:01 (43:33:01:01:01:01)
+    Source: d0:11:33:23:43:ff (d0:11:33:23:43:ff)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 934622, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: ASEM_34:dd:ed (00:12:cd:34:dd:ed), Dst: 00:44:24:11:73:22 (00:44:24:11:73:22)
+    Destination: 00:44:24:11:73:22 (00:44:24:11:73:22)
+    Source: ASEM_34:dd:ed (00:12:cd:34:dd:ed)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 1.1.1.1, Dst: 2.2.2.2
+User Datagram Protocol, Src Port: 3122, Dst Port: 433
+Data (64 bytes)
+
+```
+
+</p>
+</details>
+
+### MPLS Inner TCP
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 3
+Generate random MPLS TCP Packet? (y/n) > y
+Count (c for continous) > 1
+Source Interface > en0
+No. of MPLS labels (maximum = 10) > 2
+2024-05-07 22:35:48,254: INFO: Inner TCP packet built
+2024-05-07 22:35:48,255: INFO: MPLS TCP Packet built
+###[ Ethernet ]### 
+  dst       = 80:6b:ee:d0:e1:80
+  src       = 60:3e:5f:53:d6:4f
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 435158
+     cos       = 0
+     s         = 0
+     ttl       = 255
+###[ MPLS ]### 
+        label     = 963112
+        cos       = 0
+        s         = 1
+        ttl       = 255
+###[ Ethernet ]### 
+           dst       = bf:ae:7c:d0:37:a7
+           src       = 1c:85:64:d6:07:50
+           type      = IPv4
+###[ IP ]### 
+              version   = 4
+              ihl       = None
+              tos       = 0x0
+              len       = None
+              id        = 1
+              flags     = 
+              frag      = 0
+              ttl       = 123
+              proto     = tcp
+              chksum    = None
+              src       = 172.20.99.92
+              dst       = 172.31.69.119
+              \options   \
+###[ TCP ]### 
+                 sport     = 59886
+                 dport     = <RandShort>
+                 seq       = 0
+                 ack       = 0
+                 dataofs   = None
+                 reserved  = 0
+                 flags     = S
+                 window    = 8192
+                 chksum    = None
+                 urgptr    = 0
+                 options   = ''
+
+2024-05-07 22:35:48,256: INFO: Sending out all flows
+2024-05-07 22:35:53,349: INFO: Done sending all flows
+2024-05-07 22:35:53,359: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: Apple_53:d6:4f (60:3e:5f:53:d6:4f), Dst: 80:6b:ee:d0:e1:80 (80:6b:ee:d0:e1:80)
+    Destination: 80:6b:ee:d0:e1:80 (80:6b:ee:d0:e1:80)
+    Source: Apple_53:d6:4f (60:3e:5f:53:d6:4f)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 435158, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 963112, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: 1c:85:64:d6:07:50 (1c:85:64:d6:07:50), Dst: bf:ae:7c:d0:37:a7 (bf:ae:7c:d0:37:a7)
+    Destination: bf:ae:7c:d0:37:a7 (bf:ae:7c:d0:37:a7)
+    Source: 1c:85:64:d6:07:50 (1c:85:64:d6:07:50)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 172.20.99.92, Dst: 172.31.69.119
+Transmission Control Protocol, Src Port: 59886, Dst Port: 53607, Seq: 0, Len: 0
+```
+
+</p>
+</details>
+
+> Manual packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 3
+Generate random MPLS TCP Packet? (y/n) > n
+Inner Source MAC (de:ad:be:ef:ca:fe) > 00:12:cd:34:dd:ed 
+Inner Destination MAC > 00:44:24:11:73:22  
+Inner Source IP > 1.1.1.1
+Inner Destination IP > 2.2.2.2
+Inner TCP Source Port > 2332
+Inner TCP Destination Port > 433
+Outer Source MAC (de:ad:be:af:ca:fe) > d0:11:33:23:43:ff
+Outer Destination MAC > 43:33:01:01:01:01
+Labels in comma delimited form (Top to Bottom) > 7334,411
+Control Word (y/n) > n
+Count (c for continous) > 1
+Source Interface > en0
+2024-05-07 22:38:47,724: INFO: Inner TCP packet built
+2024-05-07 22:38:47,725: INFO: MPLS TCP Packet built
+###[ Ethernet ]### 
+  dst       = 43:33:01:01:01:01
+  src       = d0:11:33:23:43:ff
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 7334
+     cos       = 0
+     s         = 0
+     ttl       = 255
+###[ MPLS ]### 
+        label     = 411
+        cos       = 0
+        s         = 1
+        ttl       = 255
+###[ Ethernet ]### 
+           dst       = 00:44:24:11:73:22  
+           src       = 00:12:cd:34:dd:ed 
+           type      = IPv4
+###[ IP ]### 
+              version   = 4
+              ihl       = None
+              tos       = 0x0
+              len       = None
+              id        = 1
+              flags     = 
+              frag      = 0
+              ttl       = 179
+              proto     = tcp
+              chksum    = None
+              src       = 1.1.1.1
+              dst       = 2.2.2.2
+              \options   \
+###[ TCP ]### 
+                 sport     = rcc_host
+                 dport     = nnsp
+                 seq       = 0
+                 ack       = 0
+                 dataofs   = None
+                 reserved  = 0
+                 flags     = S
+                 window    = 8192
+                 chksum    = None
+                 urgptr    = 0
+                 options   = ''
+
+2024-05-07 22:38:47,727: INFO: Sending out all flows
+2024-05-07 22:38:52,866: INFO: Done sending all flows
+2024-05-07 22:38:52,877: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: d0:11:33:23:43:ff (d0:11:33:23:43:ff), Dst: 43:33:01:01:01:01 (43:33:01:01:01:01)
+    Destination: 43:33:01:01:01:01 (43:33:01:01:01:01)
+    Source: d0:11:33:23:43:ff (d0:11:33:23:43:ff)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 7334, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 411, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: ASEM_34:dd:ed (00:12:cd:34:dd:ed), Dst: 00:44:24:11:73:22 (00:44:24:11:73:22)
+    Destination: 00:44:24:11:73:22 (00:44:24:11:73:22)
+    Source: ASEM_34:dd:ed (00:12:cd:34:dd:ed)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 1.1.1.1, Dst: 2.2.2.2
+Transmission Control Protocol, Src Port: 2332, Dst Port: 433, Seq: 0, Len: 0
+```
+
+</p>
+</details>
+
+### MPLS Inner ARP
+
+> Random packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 4
+Generate random MPLS ARP Packet? (y/n) > y
+ARP Type (req/resp) > req
+Count (c for continous) > 1
+Source Interface > en0
+No. of MPLS labels (maximum = 10) > 4
+2024-05-07 22:41:11,243: INFO: Inner ARP packet built
+2024-05-07 22:41:11,243: INFO: MPLS ARP packet built
+###[ Ethernet ]### 
+  dst       = e2:3c:91:f2:96:d7
+  src       = 60:3e:5f:53:d6:4f
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 413247
+     cos       = 0
+     s         = 0
+     ttl       = 255
+###[ MPLS ]### 
+        label     = 730960
+        cos       = 0
+        s         = 0
+        ttl       = 255
+###[ MPLS ]### 
+           label     = 1039842
+           cos       = 0
+           s         = 0
+           ttl       = 255
+###[ MPLS ]### 
+              label     = 688348
+              cos       = 0
+              s         = 1
+              ttl       = 255
+###[ Ethernet ]### 
+                 dst       = ff:ff:ff:ff:ff:ff
+                 src       = 97:cc:ba:b0:9a:fe
+                 type      = ARP
+###[ ARP ]### 
+                    hwtype    = Ethernet (10Mb)
+                    ptype     = IPv4
+                    hwlen     = None
+                    plen      = None
+                    op        = who-has
+                    hwsrc     = 97:cc:ba:b0:9a:fe
+                    psrc      = 172.20.252.12
+                    hwdst     = 00:00:00:00:00:00
+                    pdst      = 172.24.70.141
+
+2024-05-07 22:41:11,245: INFO: Sending out all flows
+2024-05-07 22:41:15,886: INFO: Done sending all flows
+2024-05-07 22:41:15,897: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: Apple_53:d6:4f (60:3e:5f:53:d6:4f), Dst: e2:3c:91:f2:96:d7 (e2:3c:91:f2:96:d7)
+    Destination: e2:3c:91:f2:96:d7 (e2:3c:91:f2:96:d7)
+    Source: Apple_53:d6:4f (60:3e:5f:53:d6:4f)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 413247, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 730960, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 1039842, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 688348, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: 97:cc:ba:b0:9a:fe (97:cc:ba:b0:9a:fe), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+    Destination: Broadcast (ff:ff:ff:ff:ff:ff)
+    Source: 97:cc:ba:b0:9a:fe (97:cc:ba:b0:9a:fe)
+    Type: ARP (0x0806)
+Address Resolution Protocol (request)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: request (1)
+    Sender MAC address: 97:cc:ba:b0:9a:fe (97:cc:ba:b0:9a:fe)
+    Sender IP address: 172.20.252.12
+    Target MAC address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Target IP address: 172.24.70.141
+```
+
+</p>
+</details>
+
+> Manual packet generation
+
+<details>
+<summary>Reveal Output</summary>
+<p>
+
+```javascript
+==================================================
+Scapy based packet generator
+==================================================
+
+1 -- ICMP
+2 -- ARP
+3 -- IGMP
+4 -- Multicast
+5 -- VXLAN
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
+
+Enter your choice (1-10): 8
+Enter the number of flows > 1
+
+Building flow number [ 1 ]:
+
+Packet Type:
+
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 4
+Generate random MPLS ARP Packet? (y/n) > n
+ARP Type (req/resp) > req
+Inner Source MAC (de:ad:be:ef:ca:fe) > 97:cc:ba:b0:9a:aa    
+Inner Sender MAC > 97:cc:ba:b0:9a:aa
+Inner Sender IP > 11.1.1.1
+Inner Target IP > 22.2.2.2
+Outer Source MAC (de:ad:be:af:ca:fe) > 01:22:32:22:da:aa
+Outer Destination MAC > 31:11:22:22:aa:ac 
+Labels in comma delimited form (Top to Bottom) > 6388
+Control Word (y/n) > n
+Count (c for continous) > 1
+Source Interface > en0
+2024-05-07 22:44:18,303: INFO: Inner ARP packet built
+2024-05-07 22:44:18,304: INFO: MPLS ARP Packet built
+###[ Ethernet ]### 
+  dst       = 31:11:22:22:aa:ac
+  src       = 01:22:32:22:da:aa
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 6388
+     cos       = 0
+     s         = 1
+     ttl       = 255
+###[ Ethernet ]### 
+        dst       = ff:ff:ff:ff:ff:ff
+        src       = 97:cc:ba:b0:9a:aa
+        type      = ARP
+###[ ARP ]### 
+           hwtype    = Ethernet (10Mb)
+           ptype     = IPv4
+           hwlen     = None
+           plen      = None
+           op        = who-has
+           hwsrc     = 97:cc:ba:b0:9a:aa
+           psrc      = 11.1.1.1
+           hwdst     = 00:00:00:00:00:00
+           pdst      = 22.2.2.2
+
+2024-05-07 22:44:18,306: INFO: Sending out all flows
+2024-05-07 22:44:23,233: INFO: Done sending all flows
+2024-05-07 22:44:23,243: INFO: Module completed
+```
+
+</p>
+</details>
+
+<details>
+<summary>Reveal Packet</summary>
+<p>
+
+```javascript
+Ethernet II, Src: DesignDesign_22:da:aa (01:22:32:22:da:aa), Dst: 31:11:22:22:aa:ac (31:11:22:22:aa:ac)
+    Destination: 31:11:22:22:aa:ac (31:11:22:22:aa:ac)
+    Source: DesignDesign_22:da:aa (01:22:32:22:da:aa)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 6388, Exp: 0, S: 1, TTL: 255
+Ethernet II, Src: 97:cc:ba:b0:9a:aa (97:cc:ba:b0:9a:aa), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+    Destination: Broadcast (ff:ff:ff:ff:ff:ff)
+    Source: 97:cc:ba:b0:9a:aa (97:cc:ba:b0:9a:aa)
+    Type: ARP (0x0806)
+Address Resolution Protocol (request)
+    Hardware type: Ethernet (1)
+    Protocol type: IPv4 (0x0800)
+    Hardware size: 6
+    Protocol size: 4
+    Opcode: request (1)
+    Sender MAC address: 97:cc:ba:b0:9a:aa (97:cc:ba:b0:9a:aa)
+    Sender IP address: 11.1.1.1
+    Target MAC address: 00:00:00_00:00:00 (00:00:00:00:00:00)
+    Target IP address: 22.2.2.2
+
+```
+
+</p>
+</details>
+
 ## Load PCAP File
 
 This module allows users to load packets from a packet capture file on disk and then edit and replay those packets from an interface.
@@ -3306,10 +4746,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 6
+Enter your choice (1-10): 9
 Path to pcap file > /mnt/flash/test-trace.pcap
 2023-08-28 13:37:01,057: INFO: Pcap file loaded successfully!
 
@@ -3431,10 +4874,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 1
+Enter your choice (1-10): 1
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -3528,10 +4974,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 1
+Enter your choice (1-10): 1
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -3634,10 +5083,13 @@ Scapy based packet generator
 3 -- IGMP
 4 -- Multicast
 5 -- VXLAN
-6 -- Load PCAP File
-7 -- Exit
+6 -- Pause Frame
+7 -- Priority Flow Control
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-7): 1
+Enter your choice (1-10): 1
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
@@ -3725,13 +5177,11 @@ Internet Control Message Protocol
 </p>
 </details>
 
-## Pause Frames (802.3x)
+## Pseudowire Control Word (PCW) marking
 
-This module allows users to craft and send Ethernet Pause Frames (802.3x). The destination MAC is the 48-bit reserved multicast address of `01:80:C2:00:00:01`
+The Ethernet over MPLS (EoMPLS) Pseudowire Control Word provides a way to distinguish the PW payload from an IP payload carried over an MPLS packet switched network. For interoperability, Control Word is optional and edge devices negotiate whether to use it based on the user configuration. This functionality is supported with MPLS packet generation only.
 
-The Pause time can be specified by user. The pause time is measured in units of pause `quanta`, where each quanta is equal to 512 bit times. The range is from 0 to 65535. A pause frame with a pause quanta of 0 indicates a resume frame to restart the paused traffic.
-
-> Random Pause Frame generation
+> ICMP - With Control Word
 
 <details>
 <summary>Reveal Output</summary>
@@ -3749,29 +5199,87 @@ Scapy based packet generator
 5 -- VXLAN
 6 -- Pause Frame
 7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-9): 6
+Enter your choice (1-10): 8
 Enter the number of flows > 1
 
 Building flow number [ 1 ]:
 
-Random 802.3x Pause Frame? (y/n) > y
-Count (c for continous) > 5
-Source Interface > et4
-2023-10-13 13:00:20,368: INFO: 802.3x Pause Frame built
-###[ Ethernet ]###
-  dst       = 01:80:c2:00:00:01
-  src       = 20:65:cb:58:5c:ea
-  type      = 0x8808
-###[ MACControlPause ]###
-     _op_code  = 1
-     pause_time= 7448
+Packet Type:
 
-2023-10-13 13:00:20,369: INFO: Sending out all flows
-2023-10-13 13:00:20,430: INFO: Done sending all flows
-2023-10-13 13:00:20,472: INFO: Module completed
+1 -- MPLS - Inner ICMP
+2 -- MPLS - Inner UDP
+3 -- MPLS - Inner TCP
+4 -- MPLS - Inner ARP
+
+Enter your choice (1-4) > 1
+Generate random MPLS ICMP Packet? (y/n) > n
+ICMP Type (req/reply) > req
+Inner Source MAC (de:ad:be:ef:ca:fe) > 01:22:31:21:22:22
+Inner Destination MAC > 52:01:11:21:11:21
+Inner Source IP > 1.1.1.1
+Inner Destination IP > 2.2.2.2
+Inner TTL > 6
+Outer Source MAC (de:ad:be:af:ca:fe) > 01:11:54:34:33:33
+Outer Destination MAC > 03:21:11:22:da:aa
+Labels in comma delimited form (Top to Bottom) > 3453,4445
+Control Word (y/n) > y
+Count (c for continous) > 1
+Source Interface > en0
+2024-05-07 23:17:59,222: INFO: Inner ICMP packet built
+2024-05-07 23:17:59,223: INFO: MPLS ICMP Packet built
+###[ Ethernet ]### 
+  dst       = 03:21:11:22:da:aa
+  src       = 01:11:54:34:33:33
+  type      = MPLS
+###[ MPLS ]### 
+     label     = 3453
+     cos       = 0
+     s         = 0
+     ttl       = 255
+###[ MPLS ]### 
+        label     = 4445
+        cos       = 0
+        s         = 1
+        ttl       = 255
+###[ EoMCW ]### 
+           zero      = 0
+           reserved  = 0
+           seq       = 0
+###[ Ethernet ]### 
+              dst       = 52:01:11:21:11:21
+              src       = 01:22:31:21:22:22
+              type      = IPv4
+###[ IP ]### 
+                 version   = 4
+                 ihl       = None
+                 tos       = 0x0
+                 len       = None
+                 id        = 1
+                 flags     = 
+                 frag      = 0
+                 ttl       = 6
+                 proto     = icmp
+                 chksum    = None
+                 src       = 1.1.1.1
+                 dst       = 2.2.2.2
+                 \options   \
+###[ ICMP ]### 
+                    type      = echo-request
+                    code      = 0
+                    chksum    = None
+                    id        = 0x587
+                    seq       = 0x0
+                    unused    = ''
+###[ Raw ]### 
+                       load      = '\'\\xf6\\x99E\\xfcc\\xb4\\xa2\x17\\xa2\\xea\x08Y\\xf0#\\x97&\\x8e\\xd5\x02P\\xc7*VEA\\xc0#\\xbd\x177@\\xe5\\xc1\x02w\\xe7_\\xd7ƹ\\xbdj\\xccAW\\xe2j\x18\\xba\\xf7\x04\\xc4\x01\x15\x17<r\\xe8"\\xb1B\\xa9\\xc1'
+
+2024-05-07 23:17:59,223: INFO: Sending out all flows
+2024-05-07 23:18:04,258: INFO: Done sending all flows
+2024-05-07 23:18:04,266: INFO: Module completed
 ```
 
 </p>
@@ -3782,340 +5290,21 @@ Source Interface > et4
 <p>
 
 ```javascript
-Ethernet II, Src: 20:65:cb:58:5c:ea (20:65:cb:58:5c:ea), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Source: 20:65:cb:58:5c:ea (20:65:cb:58:5c:ea)
-    Type: MAC Control (0x8808)
-MAC Control
-    Opcode: Pause (0x0001)
-    pause_time: 7448
-```
+Ethernet II, Src: WebproTechno_34:33:33 (01:11:54:34:33:33), Dst: 03:21:11:22:da:aa (03:21:11:22:da:aa)
+    Destination: 03:21:11:22:da:aa (03:21:11:22:da:aa)
+    Source: WebproTechno_34:33:33 (01:11:54:34:33:33)
+    Type: MPLS label switched packet (0x8847)
+MultiProtocol Label Switching Header, Label: 3453, Exp: 0, S: 0, TTL: 255
+MultiProtocol Label Switching Header, Label: 4445, Exp: 0, S: 1, TTL: 255
+PW Ethernet Control Word
+    Sequence Number: 0
+Ethernet II, Src: SMT&C_21:22:22 (01:22:31:21:22:22), Dst: 52:01:11:21:11:21 (52:01:11:21:11:21)
+    Destination: 52:01:11:21:11:21 (52:01:11:21:11:21)
+    Source: SMT&C_21:22:22 (01:22:31:21:22:22)
+    Type: IPv4 (0x0800)
+Internet Protocol Version 4, Src: 1.1.1.1, Dst: 2.2.2.2
+Internet Control Message Protocol
 
-</p>
-</details>
-
-
-> Manual Pause Frame with Time in Quanta 4660
-
-<details>
-<summary>Reveal Output</summary>
-<p>
-
-```javascript
-==================================================
-Scapy based packet generator
-==================================================
-
-1 -- ICMP
-2 -- ARP
-3 -- IGMP
-4 -- Multicast
-5 -- VXLAN
-6 -- Pause Frame
-7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
-
-Enter your choice (1-9): 6
-Enter the number of flows > 1
-
-Building flow number [ 1 ]:
-
-Random 802.3x Pause Frame? (y/n) > n
-Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
-Time in Quanta (0-65535) > 4660
-Count (c for continous) > 5
-Source Interface > et4
-2023-10-13 13:05:15,487: INFO: 802.3x Pause Frame built
-###[ Ethernet ]###
-  dst       = 01:80:c2:00:00:01
-  src       = ba:ad:be:ef:ca:fe
-  type      = 0x8808
-###[ MACControlPause ]###
-     _op_code  = 1
-     pause_time= 4660
-
-2023-10-13 13:05:15,488: INFO: Sending out all flows
-2023-10-13 13:05:15,550: INFO: Done sending all flows
-2023-10-13 13:05:15,593: INFO: Module completed
-```
-
-</p>
-</details>
-
-<details>
-<summary>Reveal Packet</summary>
-<p>
-
-```javascript
-Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
-    Type: MAC Control (0x8808)
-MAC Control
-    Opcode: Pause (0x0001)
-    pause_time: 4660
-```
-
-</p>
-</details>
-
-## Priority Flow Control (802.1Qbb)
-
-This module allows users to craft and send Priority Flow Control (802.1Qbb) frames. The destination MAC is the 48-bit reserved multicast address of `01:80:C2:00:00:01`
-
-The Pause time can be specified by user. The pause time is measured in units of pause `quanta`, where each quanta is equal to 512 bit times. The range is from 0 to 65535. A pause frame with a pause quanta of 0 indicates a resume frame to restart the paused traffic.
-
-In PFC pause time in quanta can be specified for each of eight priority classes separately.
-
-By default generated PFC, will have all Classes disabled with Quanta value set to zero (0). User can provide input which class to enable and the Quanta value for the respective class.
-
-> Random PFC generation
-
-<details>
-<summary>Reveal Output</summary>
-<p>
-
-```javascript
-==================================================
-Scapy based packet generator
-==================================================
-
-1 -- ICMP
-2 -- ARP
-3 -- IGMP
-4 -- Multicast
-5 -- VXLAN
-6 -- Pause Frame
-7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
-
-Enter your choice (1-9): 7
-Enter the number of flows > 1
-
-Building flow number [ 1 ]:
-
-Random 802.1Qbb PFC Frame? (y/n) > y
-Count (c for continous) > 5
-Source Interface > et4
-2023-10-13 13:13:20,154: INFO: 802.1Qbb PFC Frame built
-###[ Ethernet ]###
-  dst       = 01:80:c2:00:00:01
-  src       = 28:fe:65:ff:28:23
-  type      = 0x8808
-###[ Raw ]###
-     load      = '\x01\x01\x00H\x00\x00\x00\x00\x00\x00@6\x00\x00\x00\x00u\\x97\x00\x00'
-###[ Padding ]###
-        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
-
-2023-10-13 13:13:20,154: INFO: Sending out all flows
-2023-10-13 13:13:20,214: INFO: Done sending all flows
-2023-10-13 13:13:20,257: INFO: Module completed
-```
-
-</p>
-</details>
-
-<details>
-<summary>Reveal Packet</summary>
-<p>
-
-```javascript
-Ethernet II, Src: DongGuan_ff:28:23 (28:fe:65:ff:28:23), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Source: DongGuan_ff:28:23 (28:fe:65:ff:28:23)
-    Type: MAC Control (0x8808)
-MAC Control
-    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
-    CBFC Class Enable Vector: 0x0048, C3, C6
-        .... .... .... ...0 = C0: False
-        .... .... .... ..0. = C1: False
-        .... .... .... .0.. = C2: False
-        .... .... .... 1... = C3: True
-        .... .... ...0 .... = C4: False
-        .... .... ..0. .... = C5: False
-        .... .... .1.. .... = C6: True
-        .... .... 0... .... = C7: False
-    CBFC Class Pause Times
-        C0: 0
-        C1: 0
-        C2: 0
-        C3: 16438
-        C4: 0
-        C5: 0
-        C6: 30103
-        C7: 0
-```
-
-
-
-</p>
-</details>
-
-> Manual PFC with default Class and Quanta values
-
-<details>
-<summary>Reveal Output</summary>
-<p>
-
-```javascript
-==================================================
-Scapy based packet generator
-==================================================
-
-1 -- ICMP
-2 -- ARP
-3 -- IGMP
-4 -- Multicast
-5 -- VXLAN
-6 -- Pause Frame
-7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
-
-Enter your choice (1-9): 7
-Enter the number of flows > 1
-
-Building flow number [ 1 ]:
-
-Random 802.1Qbb PFC Frame? (y/n) > n
-Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
-Enable Pause for Class (C0-C7) >
-Time in Quanta for Class (0-65535) >
-Count (c for continous) > 5
-Source Interface > et4
-2023-10-13 13:15:14,373: INFO: 802.1Qbb PFC Frame built
-###[ Ethernet ]###
-  dst       = 01:80:c2:00:00:01
-  src       = ba:ad:be:ef:ca:fe
-  type      = 0x8808
-###[ Raw ]###
-     load      = '\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
-###[ Padding ]###
-        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
-
-2023-10-13 13:15:14,374: INFO: Sending out all flows
-2023-10-13 13:15:14,434: INFO: Done sending all flows
-2023-10-13 13:15:14,477: INFO: Module completed
-```
-
-</p>
-</details>
-
-<details>
-<summary>Reveal Packet</summary>
-<p>
-
-```javascript
-Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
-    Type: MAC Control (0x8808)
-MAC Control
-    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
-    CBFC Class Enable Vector: 0x0000
-        .... .... .... ...0 = C0: False
-        .... .... .... ..0. = C1: False
-        .... .... .... .0.. = C2: False
-        .... .... .... 0... = C3: False
-        .... .... ...0 .... = C4: False
-        .... .... ..0. .... = C5: False
-        .... .... .0.. .... = C6: False
-        .... .... 0... .... = C7: False
-    CBFC Class Pause Times
-        C0: 0
-        C1: 0
-        C2: 0
-        C3: 0
-        C4: 0
-        C5: 0
-        C6: 0
-        C7: 0
-```
-
-</p>
-</details>
-
-> Manual PFC with Priority Flow Control Enabled for Class 1, 3, 5 and 7
-
-<details>
-<summary>Reveal Output</summary>
-<p>
-
-```javascript
-==================================================
-Scapy based packet generator
-==================================================
-
-1 -- ICMP
-2 -- ARP
-3 -- IGMP
-4 -- Multicast
-5 -- VXLAN
-6 -- Pause Frame
-7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
-
-Enter your choice (1-9): 7
-Enter the number of flows > 1
-
-Building flow number [ 1 ]:
-
-Random 802.1Qbb PFC Frame? (y/n) > n
-Source MAC (de:ad:be:ef:ca:fe) > ba:ad:be:ef:ca:fe
-Enable Pause for Class (C0-C7) > C1,C3,C5,C7
-Time in Quanta for Class (0-65535) > 100,4660,65535,0
-Count (c for continous) > 5
-Source Interface > et4
-2023-10-13 13:18:14,575: INFO: 802.1Qbb PFC Frame built
-###[ Ethernet ]###
-  dst       = 01:80:c2:00:00:01
-  src       = ba:ad:be:ef:ca:fe
-  type      = 0x8808
-###[ Raw ]###
-     load      = '\x01\x01\x00\\xaa\x00\x00\x00d\x00\x00\x124\x00\x00\\xff\\xff\x00\x00\x00\x00'
-###[ Padding ]###
-        load      = '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
-
-2023-10-13 13:18:14,576: INFO: Sending out all flows
-2023-10-13 13:18:14,634: INFO: Done sending all flows
-2023-10-13 13:18:14,676: INFO: Module completed
-```
-
-</p>
-</details>
-
-<details>
-<summary>Reveal Packet</summary>
-<p>
-
-```javascript
-Ethernet II, Src: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe), Dst: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Destination: MAC-specific-ctrl-proto-01 (01:80:c2:00:00:01)
-    Source: ba:ad:be:ef:ca:fe (ba:ad:be:ef:ca:fe)
-    Type: MAC Control (0x8808)
-MAC Control
-    Opcode: Class Based Flow Control [CBFC] Pause (0x0101)
-    CBFC Class Enable Vector: 0x00aa, C1, C3, C5, C7
-        .... .... .... ...0 = C0: False
-        .... .... .... ..1. = C1: True
-        .... .... .... .0.. = C2: False
-        .... .... .... 1... = C3: True
-        .... .... ...0 .... = C4: False
-        .... .... ..1. .... = C5: True
-        .... .... .0.. .... = C6: False
-        .... .... 1... .... = C7: True
-    CBFC Class Pause Times
-        C0: 0
-        C1: 100
-        C2: 0
-        C3: 4660
-        C4: 0
-        C5: 65535
-        C6: 0
-        C7: 0
 ```
 
 </p>

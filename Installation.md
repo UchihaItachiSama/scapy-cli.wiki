@@ -38,10 +38,11 @@ Scapy based packet generator
 5 -- VXLAN
 6 -- Pause Frame
 7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-9):
+Enter your choice (1-10):
 ```
 
 </br>
@@ -82,12 +83,13 @@ Scapy based packet generator
 5 -- VXLAN
 6 -- Pause Frame
 7 -- Priority Flow Control
-8 -- Load PCAP File
-9 -- Exit
+8 -- MPLS
+9 -- Load PCAP File
+10 -- Exit
 
-Enter your choice (1-9):
+Enter your choice (1-10):
 ```
 
-- Select the desired module (1-9) and follow the prompts.
+- Select the desired module (1-10) and follow the prompts.
 
 For detailed examples of each module refer to the [Examples](https://github.com/UchihaItachiSama/scapy-cli/wiki/Examples) section.
