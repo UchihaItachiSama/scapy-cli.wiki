@@ -14,5 +14,5 @@ Currently following packet generation modules are available.
 | MPLS | <ul><li>MPLS - Inner ICMP</li><li>MPLS - Inner UDP</li><li>MPLS - Inner TCP</li><li>MPLS - Inner ARP</li></ul></br>Pseudowire Codeword option available | :white_check_mark: | :x: | :white_check_mark: | :x: |
 | Load PCAP File | Edit and replay<ul><li>All Packets</li><li>Specific IP flows</li><li>Specific Non-IP flows</li></ul></br>Replay the same pcap | :x: | :x: | :white_check_mark: | :x: |
 
-Each of these module can be accessed from the primary menu. The sub-modules will be accessible within the respective module menu.
+Each of these module can be accessed from the primary menu. The sub-modules will be accessible within the respective module menu. 
 
